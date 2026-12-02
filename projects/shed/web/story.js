@@ -153,12 +153,13 @@ seq({ id: 'rank', set: 'P', light: 'day', a: 8.25, b: 19.62, ci: 6,
   beats: [
     { t: 8.1, p: PZ(-15, 6.5, 22), l: PZ(-2, 6, -10), fov: 56, d: [3, -2.2, -3.5], dr: 2 },
     { t: 9.42, mv: 0.45, p: PZ(-12.6, 2.4, 13.6), l: PZ(-8.4, 3.1, 8.0), fov: 46, d: [1.2, 0.3, 0.2] },
-    { t: 10.1, mv: 1.0, p: PZ(0.4, 21.6, 6.0), l: PZ(0, 19.6, PYRZ), fov: 46, d: [0.3, 0.2, -1.2], via: [[-4, 8, 14], [-1, 16, 9]] },
+    { t: 10.1, mv: 0.4, p: PZ(0.3, 3.0, 8.6), l: PZ(0, 8.5, -4), fov: 52, d: [0, 7.5, -1.5], dl: [0, 8, -4] },
+    { t: 10.9, mv: 0.55, p: PZ(0.4, 21.6, 6.0), l: PZ(0, 19.6, PYRZ), fov: 46, d: [0.3, 0.2, -1.0] },
     { t: 11.56, mv: 0.45, p: PZ(1.6, 20.1, -6.4), l: PZ(0, 19.9, PYRZ), fov: 42, d: [-0.6, 0.1, -0.5] },
     { t: 12.86, mv: 0.45, p: PZ(0.2, 21.6, 1.6), l: PZ(0, 22.3, PYRZ + 0.5), fov: 52, d: [0.4, 0.4, 0.6], dr: -2 },
     { t: 13.98, mv: 0.5, p: PZ(-4.6, 1.8, 13.4), l: PZ(-1.8, 1.4, 7.2), fov: 44, d: [0.8, 0.1, -0.6], via: [[-2, 12, 8]] },
     { t: 16.06, mv: 0.45, p: PZ(-3.2, 1.9, 21.6), l: PZ(-6.4, 1.6, 14.6), fov: 48, d: [-1.6, 0, 0.2] },
-    { t: 17.36, mv: 0.4, p: PZ(4.4, 2.5, 18.6), l: PZ(7.4, 2.5, 13.2), fov: 46, d: [0.6, 0.1, -0.5], whip: 3 },
+    { t: 17.36, mv: 0.4, p: PZ(6.1, 1.95, 19.8), l: PZ(7.6, 1.8, 13.6), fov: 50, d: [0.3, 0.05, -0.4], whip: 3 },
     { t: 18.54, mv: 0.42, p: PZ(0.6, 1.7, 23.2), l: PZ(1.7, 1.3, 17.6), fov: 46, d: [0.4, 0, -0.5] },
   ], kicks: [[14.98, 0.05], [19.24, 0.03]],
   actors: (f, T) => { const t = f / FPS, out = [];
@@ -179,8 +180,8 @@ seq({ id: 'rank', set: 'P', light: 'day', a: 8.25, b: 19.62, ci: 6,
       out.push(ch(T, 'critic', { ...live(f, 'critic', { look: -0.5 }), expr: 'smugsmile', R: 'holdUp', propR: 'magnifier' }, PZ(-9.4, 0, 15.6)));
     }
     if (t >= 17.1 && t < 18.7) { // you, confused at the map
-      out.push(ch(T, 'you', { ...live(f, 'you', { look: 0.5 }), expr: exAt(t, [[17.1, 'think'], [17.9, 'nervous']]), L: 'chin', R: armB('hang', 'point', ramp(t, 17.4, 17.6)), headTilt: q(6 * Math.sin(f * 0.2), 1) }, PZ(5.8, 0, 14.4)));
-      out.push(ch(T, 'q2', { ...live(f, 'q2', { look: 0.6 }), expr: 'shock', L: 'up' }, PZ(8.8, 0, 14.6)));
+      out.push(ch(T, 'you', { ...live(f, 'you', { look: 0.5 }), expr: exAt(t, [[17.1, 'think'], [17.9, 'nervous']]), L: armB('hang', 'point', ramp(t, 17.4, 17.6)), R: 'chin', headTilt: q(6 * Math.sin(f * 0.2), 1) }, PZ(8.5, 0, 14.9)));
+      out.push(ch(T, 'q2', { ...live(f, 'q2', { look: 0.6 }), expr: 'shock', L: 'up' }, PZ(6.3, 0, 15.2)));
     }
     if (t >= 18.3) { // the bouncer behind the velvet rope
       const step = smooth(ramp(t, 18.6, 18.95));
@@ -252,7 +253,7 @@ seq({ id: 'night', set: 'G', light: 'night', a: 27.36, b: 51.0, ci: 6,
     { t: 46.62, mv: 0.45, p: [6.4, 1.65, 4.6], l: [5.0, 1.4, -4.6], fov: 44, d: [-0.5, 0, -1.6] },
     { t: 47.98, mv: 0.45, p: [5.6, 1.6, -1.4], l: [5.3, 1.45, -5.0], fov: 42, d: [-0.15, -0.05, -1.5] },
     { t: 49.6, mv: 0.32, p: [5.25, 1.45, -4.05], l: [5.1, 1.3, -6.5], fov: 42, ci: 8 },
-    { t: 50.16, mv: 0.35, p: [5.45, 1.44, -5.55], l: [5.02, 1.3, -6.6], fov: 46, d: [-0.05, 0, -0.35], ci: 6 },
+    { t: 50.16, mv: 0.35, p: [5.62, 1.55, -4.75], l: [4.85, 1.42, -6.5], fov: 46, d: [-0.06, -0.02, -0.25], ci: 6 },
   ], kicks: [[28.1, 0.02], [33.4, 0.03], [49.62, 0.06]],
   actors: (f, T) => { const t = f / FPS, out = [];
     if (t < 32.4) { // street + alley
@@ -295,7 +296,7 @@ seq({ id: 'night', set: 'G', light: 'night', a: 27.36, b: 51.0, ci: 6,
     else { FXL.moths(fx, [-2.7, 2.45, 0.3], t, 5); FXL.sparkles(fx, [-1.35, 0.9, 1.32], t, t > 40.3 && t < 41.6 ? 8 : 0, 0.25, 0.5, 4);
       if (t > 36.6 && t < 46.6) { FXL.rings(fx, [3.6, 1.3, 3.5], t, 3, 0.55, 0.8, [0, -0.5, 0], '#7df0ff'); FXL.rings(fx, [6.2, 1.3, 2.1], t + 0.2, 3, 0.55, 0.8, [0, -0.5, 0], '#ff9af0'); }
       if (t > 42.9 && t < 43.9) fx.push({ type: 'q', x: -1.95, y: 1.92 + 0.08 * Math.sin(t * 8), z: 1.25, s: 0.55 * back(ramp(t, 42.9, 43.15)), ry: 0.3 * Math.sin(t * 4), rz: 0.2 * Math.sin(t * 5) });
-      if (t > 49.6) { FXL.steam(fx, [4.85, 1.45, -6.4], t, 6, 0.55); FXL.burst(fx, 'sparkle', [5.1, 1.4, -6.3], t - 49.62, 10, 1.6, 2, 51, 0.6, null, 1.0); }
+      if (t > 49.6) { FXL.steam(fx, [5.2, 1.45, -6.3], t, 6, 0.5); FXL.burst(fx, 'sparkle', [5.1, 1.4, -6.3], t - 49.62, 10, 1.6, 2, 51, 0.6, null, 1.0); }
       if (t > 33.38 && t < 34.4) FXL.burst(fx, 'sparkle', [-1.95, 1.55, 1.25], t - 33.4, 12, 1.6, 1.5, 61, 0.7, null, 1.0); }
     const carry = t > 39.36 && t < 40.3 ? (() => { const k = smooth(ramp(t, 39.36, 40.3)); return [lerp(1.2, -0.95, k) - 0.35, 1.22, lerp(-1.0, 0.75, k) + 0.2]; })() : null;
     return { dish: t < 40.3 ? null : 'fancy', carry, gate: t < 33 ? 0.8 : 0.1, shedDoor: t > 47.6 && t < 48.6 ? 1.1 : 0.15, microOpen: back(ramp(t, 49.6, 49.85)) * (t > 49.6 ? 1 : 0), microOn: t > 49.6 ? 0.4 : 1, microText: t < 49.6 ? (t > 46.5 ? '0:0' + Math.max(1, Math.floor(49.6 - t + 1)) : '1:30') : 'DING!', fx }; } });

@@ -182,11 +182,11 @@ const gW = { winMat: gardenWin, lights: [], bulbs: [], fairy: [] };
   add(box(0.62, 0.38, 0.44), M.white, 0, 0.19, 0, mw);
   add(box(0.15, 0.32, 0.02), M.dark, 0.21, 0.19, 0.225, mw);
   const disp = new Screen(128, 48); add(plane(0.12, 0.04), disp.mat, 0.21, 0.31, 0.237, mw, { cast: false }); for (let i = 0; i < 6; i++) add(box(0.025, 0.018, 0.01), M.metal, 0.18 + (i % 2) * 0.05, 0.25 - Math.floor(i / 2) * 0.035, 0.236, mw);
-  const mwIn = add(box(0.4, 0.3, 0.38), glow('#ffe7a0'), -0.08, 0.19, 0.0, mw, { cast: false }); mwIn.material.side = THREE.BackSide;
+  const mwIn = add(box(0.4, 0.3, 0.38), glow('#e0a24a'), -0.08, 0.19, 0.0, mw, { cast: false }); mwIn.material.side = THREE.BackSide;
   const mdoor = grp(mw, -0.29, 0.19, 0.225); add(box(0.44, 0.34, 0.03), M.white, 0.22, 0, 0, mdoor); const mglass = add(box(0.3, 0.22, 0.035), toon({ color: '#3a3020' }), 0.2, 0, 0.0, mdoor); add(box(0.03, 0.2, 0.05), M.metal, 0.4, 0, 0.03, mdoor);
   const plateR = grp(mw, -0.08, 0.06, 0); add(cyl(0.15, 0.15, 0.015, 20), toon({ color: '#d8f0ff', transparent: true, opacity: 0.8 }), 0, 0, 0, plateR); const rm = add(box(0.18, 0.05, 0.13), M.tray, 0, 0.03, 0, plateR); add(box(0.16, 0.02, 0.11), M.mush, 0, 0.05, 0, plateR);
   const mwLight = lamp(mw, -0.08, 0.2, 0.3, '#ffd27a', 0, 2.5);
-  DYN.push((S, f) => { const o = S.microOpen ?? 0; mdoor.rotation.y = -o * 1.6; plateR.rotation.y = f * 0.08; const on = S.microOn ?? 1; mwLight.intensity = on * 2.5; mglass.material.color.set(on > 0.5 ? '#c89a40' : '#3a3020');
+  DYN.push((S, f) => { const o = S.microOpen ?? 0; mdoor.rotation.y = -o * 1.15; plateR.rotation.y = f * 0.08; const on = S.microOn ?? 1; mwLight.intensity = on * 2.5; mglass.material.color.set(on > 0.5 ? '#c89a40' : '#3a3020');
     disp.draw(S.microText ?? '0:42', (g, w, h) => { g.fillStyle = '#10140e'; g.fillRect(0, 0, w, h); g.fillStyle = '#7dff6a'; g.font = '38px monospace'; g.textAlign = 'center'; g.fillText(S.microText ?? '0:42', w / 2, 38); }); });
   for (let i = 0; i < 4; i++) { add(box(0.2, 0.05, 0.15), M.tray, -0.5 + (i % 2) * 0.02, 1.17 + i * 0.055, -SD / 2 + 0.35, shed); }
   { const lab = signBoard({ lines: [{ t: '£1', c: '#c0392b' }], bg: '#f2d23a' }, 0.16, 0.08, -0.5, 1.33, -SD / 2 + 0.43, shed); }
