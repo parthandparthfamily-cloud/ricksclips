@@ -303,11 +303,11 @@ export const SHOTS = [
       if (f > 1540) for (let i = 0; i < 6; i++) { const a = f * 0.07 + i * Math.PI / 3; o.push({ type: i % 2 ? 'croissant' : 'minitower', x: 3.4 + Math.cos(a) * 0.75, y: 2.1 + 0.15 * Math.sin(a * 3), z: -3.1 + Math.sin(a) * 0.4, s: i % 2 ? 0.16 : 0.2, rz: a, ry: a }); } return o; } },
   // 52.42 "The doctor gave it a name." 53.70 "Paris syndrome." — chalk on the board, letter by letter, chalk dust
   { id: 'name', a: 1569, b: 1638, set: 'office', light: 'office', cinf: 5,
-    cam: [{ f: 1569, pos: [3.0, 1.8, 2.2], look: [-3.8, 1.55, 0.9], fov: 48 }, { f: 1590, pos: [2.0, 1.8, 1.6], look: [-3.8, 1.75, 0.8], fov: 44, e: 'out' }, { f: 1612, pos: [1.7, 1.8, 1.5], look: [-3.8, 1.8, 0.8], fov: 43 }, { f: 1638, pos: [1.4, 1.8, 1.4], look: [-3.8, 1.8, 0.8], fov: 42, e: 'lin' }],
+    cam: [{ f: 1569, pos: [3.0, 1.8, 2.2], look: [-3.8, 1.55, 0.9], fov: 48 }, { f: 1590, pos: [2.0, 1.8, 1.7], look: [-3.8, 1.75, 1.05], fov: 45, e: 'out' }, { f: 1612, pos: [1.8, 1.8, 1.65], look: [-3.8, 1.8, 1.05], fov: 44 }, { f: 1638, pos: [1.6, 1.8, 1.6], look: [-3.8, 1.8, 1.05], fov: 43, e: 'lin' }],
     focus: [-3.8, 1.85, 0.5], kicks: [{ f: 1622, a: 0.03 }],
     world: (f) => ({ board: f < 1608 ? 0 : f < 1619 ? ramp(f, 1608, 1618) * 5 / 13 : 5 / 13 + ramp(f, 1621, 1634) * 8 / 13 }),
     actors: (f) => { const k = f < 1608 ? 0 : f < 1619 ? ramp(f, 1608, 1618) * 5 / 14 : 5 / 14 + ramp(f, 1621, 1634) * 9 / 14, cz = 1.35 - k * 2.0;
-      return [A('doctor', -3.35, 0, 1.75 + 0 * cz, { expr: pick(f, [[0, 'think'], [1590, 'smile'], [1636, 'beam']]), L: f < 1606 ? arm(f, [[0, 'chin'], [1592, 'point']]) : { a: 'up', b: 'point', t: 0.5 + 0.4 * Math.sin(f * 1.3) }, propL: 'chalk', R: 'hip', look: -0.7, walk: null }, f, 18),
+      return [A('doctor', -3.35, 0, 1.68 + 0 * cz, { expr: pick(f, [[0, 'think'], [1590, 'smile'], [1636, 'beam']]), L: f < 1606 ? arm(f, [[0, 'chin'], [1592, 'point']]) : { a: 'up', b: 'point', t: 0.5 + 0.4 * Math.sin(f * 1.3) }, propL: 'chalk', R: 'hip', look: -0.7, walk: null }, f, 18),
         A('nurse', -1.2, 0, -0.9, { expr: pick(f, [[0, 'neutral'], [1625, 'shock']]), L: 'hold', propL: 'clipboard', R: 'hang' }, f, 19)]; },
     fx: (f) => { const o = []; if (f >= 1608 && f < 1636) { const k = f < 1619 ? ramp(f, 1608, 1618) : ramp(f, 1621, 1634), line1 = f < 1619; for (let i = 0; i < 3; i++) o.push({ type: 'puff', x: -3.8, y: (line1 ? 2.05 : 1.75) + i * 0.05, z: (line1 ? 0.95 - k * 0.9 : 1.2 - k * 1.4) - i * 0.06, s: 0.04 + ((f + i * 3) % 9) / 9 * 0.05, col: '#ffffff', op: 0.85 }); }
       if (f >= 1634) for (let i = 0; i < 6; i++) { const t = clamp((f - 1634) / 6); o.push({ type: 'star', x: -3.7, y: 2.45 + Math.sin(i) * 0.15, z: 1.3 - i * 0.32, s: 0.1 * t, rz: f * 0.2 + i, face: true }); } return o; } },
