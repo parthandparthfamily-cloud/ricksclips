@@ -52,3 +52,11 @@ Every mistake that has already happened once, so it never happens twice.
 - **Skipping the gate.** "Go" means run the checklist first, then ship.
 - **EEVEE "Shadow buffer full".** Too many shadow-casting lamps on a 6 GB GPU. Raise `shadow_pool_size`, halve `shadow_resolution_scale`,
   and let only key lights cast shadows.
+
+## From "The Shed" (cloud build, Dec 2026)
+- 9:16 rooms are narrow: a character and a wall prop 3 m apart can't share a frame from inside a 6 m room. Move the actor to the prop instead of widening the lens.
+- A crane/tilt-up whose look point is interpolated linearly can pass through empty sky mid-move. Give long rises their own beat that looks at the set (stairs, facade), then a second beat for the payoff.
+- Steam, sparkles and camera-flash spheres placed at lens height fill the frame on macros. Emit FX beside the subject, never on the camera's path.
+- Crowds placed "around the hero" end up between the lens and the hero during orbits. Keep extras behind the hero (z < hero z) and pop them in.
+- In a locked cloud sandbox, Mixkit, Pixabay and Freesound are unreachable. Real CC BY music still comes from librosa's example-data repo (Kevin MacLeod tracks) via raw.githubusercontent.com. Check every licence `.txt`: some there are NC (non-commercial), so skip those.
+- A low-res (#lo, 360x640) whole-video proxy renders ~4x faster and gives the same qa_motion verdict as the full render.
