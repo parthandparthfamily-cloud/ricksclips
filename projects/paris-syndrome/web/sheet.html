@@ -1,0 +1,14 @@
+<!doctype html><html><body style="margin:0;background:#f0c35a"><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const f = new FontFace('Lilita', 'url(fonts/LilitaOne.ttf)'); await f.load(); document.fonts.add(f);
+const { CAST } = await import('./cast.js'); const names = Object.keys(CAST);
+const g = document.getElementById('c').getContext('2d'); g.fillStyle = '#f0c35a'; g.fillRect(0,0,2400,1500);
+const exprs = ['grin','beam','shock','nervous','bored','laugh','stern','smirk','think','smile','angry','beam','sly','neutral','smugsmile','shock','grin'];
+const poses = [['wave','hang','camera',null],['hang','hip'],['hip','point'],['cross','cross'],['hold','hang','map'],['hip','hang'],['up','up'],['hold','hold','accordion'],['chin','hang'],['hold','hang','menu'],['up','hang','eiffel'],['mouth','hang'],['hang','hang'],['thumb','hang','camera'],['hang','hip'],['wave','hang'],['hold','hang','croissant']];
+names.forEach((n, i) => { const x = 140 + (i % 9) * 260, y = 680 + Math.floor(i / 9) * 740;
+  g.save(); g.translate(x, y); g.scale(0.92, 0.92); const p = poses[i % poses.length];
+  T.rick(g, CAST[n], { expr: exprs[i % exprs.length], L: p[0], R: p[1], propL: p[2] || null, look: 0.2 }); g.restore();
+  g.fillStyle = '#2e211d'; g.font = '40px Lilita'; g.textAlign = 'center'; g.fillText(n, x, y + 50); });
+window.done = 1;
+</script></body></html>

@@ -26,7 +26,18 @@ Every mistake that has already happened once, so it never happens twice.
 - Sign text can overflow its board: auto-fit sign text.
 - A camera that is fitted to "include everyone" can fly backwards through a wall. Clamp every camera key inside the set's walls and ceiling.
 
+- (Paris Syndrome) 9:16 frames are only ~1.1 m wide at 5 m (fov 42). A 3 m chalkboard or two people 1.5 m apart never fit:
+  shrink the prop (two-line board), or place the pair along the camera's right-vector at ±0.45 m and check the maths before rendering.
+- (Paris Syndrome) Billboard cards behind furniture: a chair back, a parked car or a bench between camera and card hides the character.
+  Check each set's clutter along the camera line (a parked car hid a whole crowd; an armchair hid the hero).
+- (Paris Syndrome) Planes/vehicles: film from the side the stairs/door are on, and make plane shots track the moving object
+  (`track:` in the shot) instead of fixed look keys, or the plane leaves the frame.
+- (Paris Syndrome) Scaled-down reusable props (mini Eiffel) must scale every constant (a 0.6 m plate offset made giant slabs).
+
 ## Audio
+- Cloud sessions can't reach Pixabay/Mixkit/Freesound. Real CC0/CC BY audio that IS reachable via git: Sonic Pi samples
+  (github.com/sonic-pi-net/sonic-pi etc/samples, CC0 freesound recordings), Kenney starter kits (CC0), librosa/data (Kevin MacLeod CC BY tracks;
+  avoid its NC tracks for monetised videos).
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).
   The video can be longer; a cut word can't be fixed.
 - Music/SFX too loud drowns the narrator. Keep them under the voice like Ricks, or quieter.
