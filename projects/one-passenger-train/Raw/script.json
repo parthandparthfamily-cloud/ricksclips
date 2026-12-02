@@ -1,0 +1,1265 @@
+{
+  "word_count": 252,
+  "words": [
+    {
+      "word": "In",
+      "start": 0.1,
+      "end": 0.16
+    },
+    {
+      "word": "Japan",
+      "start": 0.22,
+      "end": 0.6
+    },
+    {
+      "word": "a",
+      "start": 0.86,
+      "end": 0.88
+    },
+    {
+      "word": "train",
+      "start": 0.98,
+      "end": 1.18
+    },
+    {
+      "word": "company",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "kept",
+      "start": 1.66,
+      "end": 1.84
+    },
+    {
+      "word": "an",
+      "start": 1.9,
+      "end": 1.94
+    },
+    {
+      "word": "entire",
+      "start": 2.0,
+      "end": 2.4
+    },
+    {
+      "word": "station",
+      "start": 2.48,
+      "end": 2.82
+    },
+    {
+      "word": "running",
+      "start": 2.92,
+      "end": 3.16
+    },
+    {
+      "word": "for",
+      "start": 3.22,
+      "end": 3.32
+    },
+    {
+      "word": "just",
+      "start": 3.38,
+      "end": 3.54
+    },
+    {
+      "word": "one",
+      "start": 3.74,
+      "end": 3.84
+    },
+    {
+      "word": "passenger",
+      "start": 3.92,
+      "end": 4.38
+    },
+    {
+      "word": "Imagine",
+      "start": 4.66,
+      "end": 5.0
+    },
+    {
+      "word": "you're",
+      "start": 5.02,
+      "end": 5.18
+    },
+    {
+      "word": "15",
+      "start": 5.2,
+      "end": 5.62
+    },
+    {
+      "word": "living",
+      "start": 5.88,
+      "end": 6.12
+    },
+    {
+      "word": "in",
+      "start": 6.16,
+      "end": 6.2
+    },
+    {
+      "word": "a",
+      "start": 6.26,
+      "end": 6.28
+    },
+    {
+      "word": "tiny",
+      "start": 6.36,
+      "end": 6.64
+    },
+    {
+      "word": "village",
+      "start": 6.72,
+      "end": 7.0
+    },
+    {
+      "word": "in",
+      "start": 7.06,
+      "end": 7.1
+    },
+    {
+      "word": "snowy",
+      "start": 7.22,
+      "end": 7.52
+    },
+    {
+      "word": "Hokkaido",
+      "start": 7.56,
+      "end": 8.02
+    },
+    {
+      "word": "Every",
+      "start": 8.36,
+      "end": 8.56
+    },
+    {
+      "word": "morning",
+      "start": 8.62,
+      "end": 8.9
+    },
+    {
+      "word": "a",
+      "start": 9.14,
+      "end": 9.16
+    },
+    {
+      "word": "train",
+      "start": 9.24,
+      "end": 9.44
+    },
+    {
+      "word": "stops",
+      "start": 9.54,
+      "end": 9.86
+    },
+    {
+      "word": "at",
+      "start": 9.92,
+      "end": 9.96
+    },
+    {
+      "word": "a",
+      "start": 10.02,
+      "end": 10.04
+    },
+    {
+      "word": "little",
+      "start": 10.08,
+      "end": 10.28
+    },
+    {
+      "word": "wooden",
+      "start": 10.32,
+      "end": 10.54
+    },
+    {
+      "word": "platform",
+      "start": 10.62,
+      "end": 11.08
+    },
+    {
+      "word": "in",
+      "start": 11.12,
+      "end": 11.16
+    },
+    {
+      "word": "the",
+      "start": 11.22,
+      "end": 11.28
+    },
+    {
+      "word": "middle",
+      "start": 11.32,
+      "end": 11.5
+    },
+    {
+      "word": "of",
+      "start": 11.54,
+      "end": 11.58
+    },
+    {
+      "word": "nowhere",
+      "start": 11.66,
+      "end": 12.0
+    },
+    {
+      "word": "Nobody",
+      "start": 12.28,
+      "end": 12.56
+    },
+    {
+      "word": "gets",
+      "start": 12.62,
+      "end": 12.8
+    },
+    {
+      "word": "off",
+      "start": 12.94,
+      "end": 13.04
+    },
+    {
+      "word": "and",
+      "start": 13.26,
+      "end": 13.34
+    },
+    {
+      "word": "only",
+      "start": 13.46,
+      "end": 13.64
+    },
+    {
+      "word": "you",
+      "start": 13.72,
+      "end": 13.82
+    },
+    {
+      "word": "get",
+      "start": 13.9,
+      "end": 14.02
+    },
+    {
+      "word": "on",
+      "start": 14.16,
+      "end": 14.22
+    },
+    {
+      "word": "Every",
+      "start": 14.52,
+      "end": 14.74
+    },
+    {
+      "word": "evening",
+      "start": 14.84,
+      "end": 15.12
+    },
+    {
+      "word": "it",
+      "start": 15.34,
+      "end": 15.4
+    },
+    {
+      "word": "brings",
+      "start": 15.44,
+      "end": 15.66
+    },
+    {
+      "word": "you",
+      "start": 15.7,
+      "end": 15.78
+    },
+    {
+      "word": "back",
+      "start": 15.84,
+      "end": 16.06
+    },
+    {
+      "word": "At",
+      "start": 16.68,
+      "end": 16.72
+    },
+    {
+      "word": "first",
+      "start": 16.82,
+      "end": 17.1
+    },
+    {
+      "word": "it",
+      "start": 17.3,
+      "end": 17.34
+    },
+    {
+      "word": "feels",
+      "start": 17.4,
+      "end": 17.62
+    },
+    {
+      "word": "normal",
+      "start": 17.72,
+      "end": 18.0
+    },
+    {
+      "word": "It's",
+      "start": 18.26,
+      "end": 18.38
+    },
+    {
+      "word": "just",
+      "start": 18.44,
+      "end": 18.62
+    },
+    {
+      "word": "your",
+      "start": 18.64,
+      "end": 18.78
+    },
+    {
+      "word": "train",
+      "start": 18.82,
+      "end": 19.06
+    },
+    {
+      "word": "Then",
+      "start": 19.32,
+      "end": 19.44
+    },
+    {
+      "word": "you",
+      "start": 19.46,
+      "end": 19.56
+    },
+    {
+      "word": "start",
+      "start": 19.62,
+      "end": 19.8
+    },
+    {
+      "word": "noticing",
+      "start": 19.9,
+      "end": 20.3
+    },
+    {
+      "word": "things",
+      "start": 20.34,
+      "end": 20.6
+    },
+    {
+      "word": "The",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "word": "other",
+      "start": 20.98,
+      "end": 21.14
+    },
+    {
+      "word": "small",
+      "start": 21.2,
+      "end": 21.44
+    },
+    {
+      "word": "stations",
+      "start": 21.48,
+      "end": 21.9
+    },
+    {
+      "word": "on",
+      "start": 21.96,
+      "end": 22.0
+    },
+    {
+      "word": "the",
+      "start": 22.04,
+      "end": 22.12
+    },
+    {
+      "word": "line",
+      "start": 22.16,
+      "end": 22.4
+    },
+    {
+      "word": "are",
+      "start": 22.56,
+      "end": 22.64
+    },
+    {
+      "word": "closing",
+      "start": 22.7,
+      "end": 23.04
+    },
+    {
+      "word": "one",
+      "start": 23.18,
+      "end": 23.3
+    },
+    {
+      "word": "by",
+      "start": 23.34,
+      "end": 23.46
+    },
+    {
+      "word": "one",
+      "start": 23.64,
+      "end": 23.74
+    },
+    {
+      "word": "The",
+      "start": 23.94,
+      "end": 24.02
+    },
+    {
+      "word": "rail",
+      "start": 24.08,
+      "end": 24.26
+    },
+    {
+      "word": "company",
+      "start": 24.34,
+      "end": 24.64
+    },
+    {
+      "word": "is",
+      "start": 24.7,
+      "end": 24.76
+    },
+    {
+      "word": "losing",
+      "start": 24.84,
+      "end": 25.12
+    },
+    {
+      "word": "money",
+      "start": 25.16,
+      "end": 25.38
+    },
+    {
+      "word": "and",
+      "start": 25.56,
+      "end": 25.64
+    },
+    {
+      "word": "you're",
+      "start": 25.66,
+      "end": 25.82
+    },
+    {
+      "word": "the",
+      "start": 25.84,
+      "end": 25.92
+    },
+    {
+      "word": "only",
+      "start": 26.06,
+      "end": 26.24
+    },
+    {
+      "word": "person",
+      "start": 26.32,
+      "end": 26.58
+    },
+    {
+      "word": "who",
+      "start": 26.64,
+      "end": 26.7
+    },
+    {
+      "word": "uses",
+      "start": 26.82,
+      "end": 27.02
+    },
+    {
+      "word": "this",
+      "start": 27.08,
+      "end": 27.18
+    },
+    {
+      "word": "stop",
+      "start": 27.26,
+      "end": 27.52
+    },
+    {
+      "word": "every",
+      "start": 27.8,
+      "end": 28.0
+    },
+    {
+      "word": "single",
+      "start": 28.08,
+      "end": 28.32
+    },
+    {
+      "word": "day",
+      "start": 28.38,
+      "end": 28.56
+    },
+    {
+      "word": "So",
+      "start": 28.86,
+      "end": 28.96
+    },
+    {
+      "word": "why",
+      "start": 29.08,
+      "end": 29.24
+    },
+    {
+      "word": "are",
+      "start": 29.28,
+      "end": 29.36
+    },
+    {
+      "word": "they",
+      "start": 29.4,
+      "end": 29.5
+    },
+    {
+      "word": "still",
+      "start": 29.58,
+      "end": 29.78
+    },
+    {
+      "word": "stopping",
+      "start": 29.84,
+      "end": 30.2
+    },
+    {
+      "word": "Nobody",
+      "start": 30.5,
+      "end": 30.8
+    },
+    {
+      "word": "explains",
+      "start": 30.88,
+      "end": 31.28
+    },
+    {
+      "word": "it",
+      "start": 31.36,
+      "end": 31.4
+    },
+    {
+      "word": "The",
+      "start": 31.84,
+      "end": 31.92
+    },
+    {
+      "word": "driver",
+      "start": 31.96,
+      "end": 32.26
+    },
+    {
+      "word": "just",
+      "start": 32.32,
+      "end": 32.5
+    },
+    {
+      "word": "nods",
+      "start": 32.6,
+      "end": 32.86
+    },
+    {
+      "word": "when",
+      "start": 32.9,
+      "end": 33.0
+    },
+    {
+      "word": "you",
+      "start": 33.02,
+      "end": 33.1
+    },
+    {
+      "word": "board",
+      "start": 33.16,
+      "end": 33.4
+    },
+    {
+      "word": "The",
+      "start": 33.62,
+      "end": 33.7
+    },
+    {
+      "word": "train",
+      "start": 33.76,
+      "end": 33.96
+    },
+    {
+      "word": "shows",
+      "start": 34.04,
+      "end": 34.26
+    },
+    {
+      "word": "up",
+      "start": 34.34,
+      "end": 34.4
+    },
+    {
+      "word": "on",
+      "start": 34.5,
+      "end": 34.54
+    },
+    {
+      "word": "time",
+      "start": 34.62,
+      "end": 34.88
+    },
+    {
+      "word": "in",
+      "start": 34.92,
+      "end": 34.96
+    },
+    {
+      "word": "the",
+      "start": 35.02,
+      "end": 35.08
+    },
+    {
+      "word": "rain",
+      "start": 35.14,
+      "end": 35.36
+    },
+    {
+      "word": "in",
+      "start": 35.6,
+      "end": 35.64
+    },
+    {
+      "word": "the",
+      "start": 35.68,
+      "end": 35.76
+    },
+    {
+      "word": "snow",
+      "start": 35.82,
+      "end": 36.06
+    },
+    {
+      "word": "and",
+      "start": 36.3,
+      "end": 36.38
+    },
+    {
+      "word": "on",
+      "start": 36.44,
+      "end": 36.48
+    },
+    {
+      "word": "the",
+      "start": 36.52,
+      "end": 36.6
+    },
+    {
+      "word": "coldest",
+      "start": 36.66,
+      "end": 37.0
+    },
+    {
+      "word": "mornings",
+      "start": 37.08,
+      "end": 37.36
+    },
+    {
+      "word": "of",
+      "start": 37.42,
+      "end": 37.46
+    },
+    {
+      "word": "the",
+      "start": 37.5,
+      "end": 37.56
+    },
+    {
+      "word": "year",
+      "start": 37.62,
+      "end": 37.76
+    },
+    {
+      "word": "Exams",
+      "start": 38.1,
+      "end": 38.48
+    },
+    {
+      "word": "come",
+      "start": 38.52,
+      "end": 38.74
+    },
+    {
+      "word": "winter",
+      "start": 39.02,
+      "end": 39.28
+    },
+    {
+      "word": "comes",
+      "start": 39.34,
+      "end": 39.6
+    },
+    {
+      "word": "then",
+      "start": 39.84,
+      "end": 39.96
+    },
+    {
+      "word": "summer",
+      "start": 40.1,
+      "end": 40.34
+    },
+    {
+      "word": "then",
+      "start": 40.58,
+      "end": 40.68
+    },
+    {
+      "word": "exams",
+      "start": 40.76,
+      "end": 41.1
+    },
+    {
+      "word": "again",
+      "start": 41.14,
+      "end": 41.36
+    },
+    {
+      "word": "And",
+      "start": 41.58,
+      "end": 41.66
+    },
+    {
+      "word": "then",
+      "start": 41.7,
+      "end": 41.8
+    },
+    {
+      "word": "it's",
+      "start": 41.86,
+      "end": 41.96
+    },
+    {
+      "word": "graduation",
+      "start": 42.0,
+      "end": 42.58
+    },
+    {
+      "word": "day",
+      "start": 42.64,
+      "end": 42.8
+    },
+    {
+      "word": "You",
+      "start": 43.02,
+      "end": 43.1
+    },
+    {
+      "word": "step",
+      "start": 43.18,
+      "end": 43.36
+    },
+    {
+      "word": "off",
+      "start": 43.46,
+      "end": 43.56
+    },
+    {
+      "word": "that",
+      "start": 43.6,
+      "end": 43.74
+    },
+    {
+      "word": "platform",
+      "start": 43.8,
+      "end": 44.24
+    },
+    {
+      "word": "for",
+      "start": 44.32,
+      "end": 44.4
+    },
+    {
+      "word": "the",
+      "start": 44.44,
+      "end": 44.52
+    },
+    {
+      "word": "last",
+      "start": 44.56,
+      "end": 44.78
+    },
+    {
+      "word": "time",
+      "start": 44.84,
+      "end": 45.06
+    },
+    {
+      "word": "with",
+      "start": 45.1,
+      "end": 45.2
+    },
+    {
+      "word": "your",
+      "start": 45.24,
+      "end": 45.34
+    },
+    {
+      "word": "diploma",
+      "start": 45.36,
+      "end": 45.74
+    },
+    {
+      "word": "in",
+      "start": 45.8,
+      "end": 45.84
+    },
+    {
+      "word": "your",
+      "start": 45.88,
+      "end": 46.0
+    },
+    {
+      "word": "hand",
+      "start": 46.04,
+      "end": 46.24
+    },
+    {
+      "word": "A",
+      "start": 46.84,
+      "end": 46.86
+    },
+    {
+      "word": "few",
+      "start": 46.92,
+      "end": 47.04
+    },
+    {
+      "word": "weeks",
+      "start": 47.1,
+      "end": 47.28
+    },
+    {
+      "word": "later",
+      "start": 47.34,
+      "end": 47.58
+    },
+    {
+      "word": "the",
+      "start": 47.78,
+      "end": 47.88
+    },
+    {
+      "word": "station",
+      "start": 47.92,
+      "end": 48.24
+    },
+    {
+      "word": "closes",
+      "start": 48.32,
+      "end": 48.68
+    },
+    {
+      "word": "forever",
+      "start": 48.76,
+      "end": 49.12
+    },
+    {
+      "word": "You",
+      "start": 49.4,
+      "end": 49.48
+    },
+    {
+      "word": "see",
+      "start": 49.52,
+      "end": 49.66
+    },
+    {
+      "word": "the",
+      "start": 49.86,
+      "end": 49.94
+    },
+    {
+      "word": "company",
+      "start": 50.0,
+      "end": 50.28
+    },
+    {
+      "word": "had",
+      "start": 50.34,
+      "end": 50.4
+    },
+    {
+      "word": "planned",
+      "start": 50.48,
+      "end": 50.74
+    },
+    {
+      "word": "to",
+      "start": 50.76,
+      "end": 50.82
+    },
+    {
+      "word": "shut",
+      "start": 50.86,
+      "end": 51.02
+    },
+    {
+      "word": "it",
+      "start": 51.08,
+      "end": 51.12
+    },
+    {
+      "word": "down",
+      "start": 51.18,
+      "end": 51.4
+    },
+    {
+      "word": "But",
+      "start": 51.58,
+      "end": 51.66
+    },
+    {
+      "word": "a",
+      "start": 51.72,
+      "end": 51.74
+    },
+    {
+      "word": "student",
+      "start": 51.82,
+      "end": 52.12
+    },
+    {
+      "word": "still",
+      "start": 52.2,
+      "end": 52.4
+    },
+    {
+      "word": "needed",
+      "start": 52.46,
+      "end": 52.68
+    },
+    {
+      "word": "it",
+      "start": 52.74,
+      "end": 52.8
+    },
+    {
+      "word": "to",
+      "start": 52.82,
+      "end": 52.88
+    },
+    {
+      "word": "get",
+      "start": 52.9,
+      "end": 53.02
+    },
+    {
+      "word": "to",
+      "start": 53.06,
+      "end": 53.12
+    },
+    {
+      "word": "school",
+      "start": 53.16,
+      "end": 53.44
+    },
+    {
+      "word": "so",
+      "start": 53.64,
+      "end": 53.74
+    },
+    {
+      "word": "the",
+      "start": 53.8,
+      "end": 53.88
+    },
+    {
+      "word": "train",
+      "start": 53.94,
+      "end": 54.12
+    },
+    {
+      "word": "kept",
+      "start": 54.2,
+      "end": 54.36
+    },
+    {
+      "word": "coming",
+      "start": 54.42,
+      "end": 54.68
+    },
+    {
+      "word": "morning",
+      "start": 54.92,
+      "end": 55.2
+    },
+    {
+      "word": "and",
+      "start": 55.24,
+      "end": 55.3
+    },
+    {
+      "word": "evening",
+      "start": 55.4,
+      "end": 55.66
+    },
+    {
+      "word": "until",
+      "start": 55.86,
+      "end": 56.06
+    },
+    {
+      "word": "you",
+      "start": 56.1,
+      "end": 56.18
+    },
+    {
+      "word": "didn't",
+      "start": 56.24,
+      "end": 56.44
+    },
+    {
+      "word": "need",
+      "start": 56.5,
+      "end": 56.64
+    },
+    {
+      "word": "it",
+      "start": 56.7,
+      "end": 56.74
+    },
+    {
+      "word": "anymore",
+      "start": 56.8,
+      "end": 57.1
+    },
+    {
+      "word": "There",
+      "start": 57.56,
+      "end": 57.68
+    },
+    {
+      "word": "was",
+      "start": 57.72,
+      "end": 57.8
+    },
+    {
+      "word": "no",
+      "start": 57.88,
+      "end": 57.98
+    },
+    {
+      "word": "speech",
+      "start": 58.1,
+      "end": 58.4
+    },
+    {
+      "word": "and",
+      "start": 58.62,
+      "end": 58.7
+    },
+    {
+      "word": "no",
+      "start": 58.74,
+      "end": 58.84
+    },
+    {
+      "word": "ceremony",
+      "start": 58.96,
+      "end": 59.4
+    },
+    {
+      "word": "just",
+      "start": 59.66,
+      "end": 59.82
+    },
+    {
+      "word": "a",
+      "start": 59.88,
+      "end": 59.9
+    },
+    {
+      "word": "train",
+      "start": 59.98,
+      "end": 60.2
+    },
+    {
+      "word": "that",
+      "start": 60.28,
+      "end": 60.36
+    },
+    {
+      "word": "never",
+      "start": 60.5,
+      "end": 60.72
+    },
+    {
+      "word": "forgot",
+      "start": 60.8,
+      "end": 61.06
+    },
+    {
+      "word": "to",
+      "start": 61.1,
+      "end": 61.16
+    },
+    {
+      "word": "stop",
+      "start": 61.2,
+      "end": 61.46
+    },
+    {
+      "word": "Because",
+      "start": 61.8,
+      "end": 62.04
+    },
+    {
+      "word": "sometimes",
+      "start": 62.1,
+      "end": 62.56
+    },
+    {
+      "word": "the",
+      "start": 62.64,
+      "end": 62.72
+    },
+    {
+      "word": "most",
+      "start": 62.76,
+      "end": 62.94
+    },
+    {
+      "word": "expensive",
+      "start": 63.0,
+      "end": 63.5
+    },
+    {
+      "word": "train",
+      "start": 63.56,
+      "end": 63.74
+    },
+    {
+      "word": "in",
+      "start": 63.8,
+      "end": 63.84
+    },
+    {
+      "word": "the",
+      "start": 63.88,
+      "end": 63.94
+    },
+    {
+      "word": "world",
+      "start": 64.0,
+      "end": 64.22
+    },
+    {
+      "word": "is",
+      "start": 64.32,
+      "end": 64.38
+    },
+    {
+      "word": "the",
+      "start": 64.42,
+      "end": 64.5
+    },
+    {
+      "word": "one",
+      "start": 64.6,
+      "end": 64.68
+    },
+    {
+      "word": "that",
+      "start": 64.7,
+      "end": 64.8
+    },
+    {
+      "word": "carries",
+      "start": 64.86,
+      "end": 65.14
+    },
+    {
+      "word": "only",
+      "start": 65.22,
+      "end": 65.38
+    },
+    {
+      "word": "one",
+      "start": 65.56,
+      "end": 65.66
+    },
+    {
+      "word": "person",
+      "start": 65.74,
+      "end": 66.06
+    },
+    {
+      "word": "Was",
+      "start": 66.36,
+      "end": 66.46
+    },
+    {
+      "word": "this",
+      "start": 66.52,
+      "end": 66.64
+    },
+    {
+      "word": "a",
+      "start": 66.72,
+      "end": 66.74
+    },
+    {
+      "word": "smart",
+      "start": 66.8,
+      "end": 67.04
+    },
+    {
+      "word": "decision",
+      "start": 67.12,
+      "end": 67.5
+    },
+    {
+      "word": "or",
+      "start": 67.76,
+      "end": 67.82
+    },
+    {
+      "word": "a",
+      "start": 67.9,
+      "end": 67.92
+    },
+    {
+      "word": "waste",
+      "start": 67.98,
+      "end": 68.2
+    },
+    {
+      "word": "of",
+      "start": 68.26,
+      "end": 68.3
+    },
+    {
+      "word": "money",
+      "start": 68.38,
+      "end": 68.58
+    },
+    {
+      "word": "Tell",
+      "start": 68.84,
+      "end": 69.0
+    },
+    {
+      "word": "me",
+      "start": 69.04,
+      "end": 69.12
+    },
+    {
+      "word": "in",
+      "start": 69.18,
+      "end": 69.22
+    },
+    {
+      "word": "the",
+      "start": 69.26,
+      "end": 69.32
+    },
+    {
+      "word": "comments",
+      "start": 69.36,
+      "end": 69.74
+    }
+  ]
+}

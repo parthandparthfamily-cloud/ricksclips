@@ -1,0 +1,183 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: W,Lilita One,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.22,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}In
+Dialogue: 0,0:00:00.22,0:00:00.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Japan
+Dialogue: 0,0:00:00.86,0:00:01.28,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a train
+Dialogue: 0,0:00:01.28,0:00:01.66,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}company
+Dialogue: 0,0:00:01.66,0:00:02.00,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}kept an
+Dialogue: 0,0:00:02.00,0:00:02.48,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}entire
+Dialogue: 0,0:00:02.48,0:00:02.92,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}station
+Dialogue: 0,0:00:02.92,0:00:03.22,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}running
+Dialogue: 0,0:00:03.22,0:00:03.74,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}for just
+Dialogue: 0,0:00:03.74,0:00:03.92,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}one
+Dialogue: 0,0:00:03.92,0:00:04.66,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}passenger
+Dialogue: 0,0:00:04.66,0:00:05.02,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Imagine
+Dialogue: 0,0:00:05.02,0:00:05.88,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you're 15
+Dialogue: 0,0:00:05.88,0:00:06.26,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}living in
+Dialogue: 0,0:00:06.26,0:00:06.72,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a tiny
+Dialogue: 0,0:00:06.72,0:00:07.22,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}village in
+Dialogue: 0,0:00:07.22,0:00:07.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}snowy
+Dialogue: 0,0:00:07.56,0:00:08.36,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Hokkaido
+Dialogue: 0,0:00:08.36,0:00:08.62,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Every
+Dialogue: 0,0:00:08.62,0:00:09.14,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}morning
+Dialogue: 0,0:00:09.14,0:00:09.54,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a train
+Dialogue: 0,0:00:09.54,0:00:10.02,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}stops at
+Dialogue: 0,0:00:10.02,0:00:10.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a little
+Dialogue: 0,0:00:10.32,0:00:10.62,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}wooden
+Dialogue: 0,0:00:10.62,0:00:11.22,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}platform in
+Dialogue: 0,0:00:11.22,0:00:11.54,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the middle
+Dialogue: 0,0:00:11.54,0:00:12.28,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}of nowhere
+Dialogue: 0,0:00:12.28,0:00:12.62,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Nobody
+Dialogue: 0,0:00:12.62,0:00:12.94,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}gets
+Dialogue: 0,0:00:12.94,0:00:13.26,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}off
+Dialogue: 0,0:00:13.26,0:00:13.72,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and only
+Dialogue: 0,0:00:13.72,0:00:14.16,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you get
+Dialogue: 0,0:00:14.16,0:00:14.52,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}on
+Dialogue: 0,0:00:14.52,0:00:14.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Every
+Dialogue: 0,0:00:14.84,0:00:15.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}evening
+Dialogue: 0,0:00:15.34,0:00:15.70,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}it brings
+Dialogue: 0,0:00:15.70,0:00:16.16,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you back
+Dialogue: 0,0:00:16.68,0:00:17.30,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}At first
+Dialogue: 0,0:00:17.30,0:00:17.72,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}it feels
+Dialogue: 0,0:00:17.72,0:00:18.26,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}normal
+Dialogue: 0,0:00:18.26,0:00:18.44,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}It's
+Dialogue: 0,0:00:18.44,0:00:18.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}just
+Dialogue: 0,0:00:18.64,0:00:18.82,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}your
+Dialogue: 0,0:00:18.82,0:00:19.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}train
+Dialogue: 0,0:00:19.32,0:00:19.46,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Then
+Dialogue: 0,0:00:19.46,0:00:19.90,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you start
+Dialogue: 0,0:00:19.90,0:00:20.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}noticing
+Dialogue: 0,0:00:20.34,0:00:20.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}things
+Dialogue: 0,0:00:20.80,0:00:21.20,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}The other
+Dialogue: 0,0:00:21.20,0:00:21.48,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}small
+Dialogue: 0,0:00:21.48,0:00:22.04,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}stations on
+Dialogue: 0,0:00:22.04,0:00:22.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the line
+Dialogue: 0,0:00:22.56,0:00:23.18,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}are closing
+Dialogue: 0,0:00:23.18,0:00:23.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}one by
+Dialogue: 0,0:00:23.64,0:00:23.94,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}one
+Dialogue: 0,0:00:23.94,0:00:24.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}The rail
+Dialogue: 0,0:00:24.34,0:00:24.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}company is
+Dialogue: 0,0:00:24.84,0:00:25.16,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}losing
+Dialogue: 0,0:00:25.16,0:00:25.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}money
+Dialogue: 0,0:00:25.56,0:00:25.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and you're
+Dialogue: 0,0:00:25.84,0:00:26.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the only
+Dialogue: 0,0:00:26.32,0:00:26.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}person
+Dialogue: 0,0:00:26.64,0:00:27.08,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}who uses
+Dialogue: 0,0:00:27.08,0:00:27.26,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}this
+Dialogue: 0,0:00:27.26,0:00:27.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}stop
+Dialogue: 0,0:00:27.80,0:00:28.08,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}every
+Dialogue: 0,0:00:28.08,0:00:28.38,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}single
+Dialogue: 0,0:00:28.38,0:00:28.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}day
+Dialogue: 0,0:00:28.86,0:00:29.28,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}So why
+Dialogue: 0,0:00:29.28,0:00:29.58,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}are they
+Dialogue: 0,0:00:29.58,0:00:29.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}still
+Dialogue: 0,0:00:29.84,0:00:30.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}stopping
+Dialogue: 0,0:00:30.50,0:00:30.88,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Nobody
+Dialogue: 0,0:00:30.88,0:00:31.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}explains it
+Dialogue: 0,0:00:31.84,0:00:32.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}The driver
+Dialogue: 0,0:00:32.32,0:00:32.60,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}just
+Dialogue: 0,0:00:32.60,0:00:32.90,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}nods
+Dialogue: 0,0:00:32.90,0:00:33.02,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}when
+Dialogue: 0,0:00:33.02,0:00:33.62,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you board
+Dialogue: 0,0:00:33.62,0:00:34.04,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}The train
+Dialogue: 0,0:00:34.04,0:00:34.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}shows up
+Dialogue: 0,0:00:34.50,0:00:34.92,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}on time
+Dialogue: 0,0:00:34.92,0:00:35.14,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}in the
+Dialogue: 0,0:00:35.14,0:00:35.60,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}rain
+Dialogue: 0,0:00:35.60,0:00:35.82,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}in the
+Dialogue: 0,0:00:35.82,0:00:36.30,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}snow
+Dialogue: 0,0:00:36.30,0:00:36.52,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and on
+Dialogue: 0,0:00:36.52,0:00:37.08,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the coldest
+Dialogue: 0,0:00:37.08,0:00:37.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}mornings of
+Dialogue: 0,0:00:37.50,0:00:38.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the year
+Dialogue: 0,0:00:38.10,0:00:38.52,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Exams
+Dialogue: 0,0:00:38.52,0:00:39.02,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}come
+Dialogue: 0,0:00:39.02,0:00:39.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}winter
+Dialogue: 0,0:00:39.34,0:00:39.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}comes
+Dialogue: 0,0:00:39.84,0:00:40.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}then
+Dialogue: 0,0:00:40.10,0:00:40.58,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}summer
+Dialogue: 0,0:00:40.58,0:00:40.76,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}then
+Dialogue: 0,0:00:40.76,0:00:41.14,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}exams
+Dialogue: 0,0:00:41.14,0:00:41.58,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}again
+Dialogue: 0,0:00:41.58,0:00:41.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}And then
+Dialogue: 0,0:00:41.86,0:00:42.00,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}it's
+Dialogue: 0,0:00:42.00,0:00:42.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}graduation
+Dialogue: 0,0:00:42.64,0:00:43.02,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}day
+Dialogue: 0,0:00:43.02,0:00:43.46,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}You step
+Dialogue: 0,0:00:43.46,0:00:43.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}off that
+Dialogue: 0,0:00:43.80,0:00:44.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}platform
+Dialogue: 0,0:00:44.32,0:00:44.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}for the
+Dialogue: 0,0:00:44.56,0:00:44.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}last
+Dialogue: 0,0:00:44.84,0:00:45.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}time
+Dialogue: 0,0:00:45.10,0:00:45.24,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}with
+Dialogue: 0,0:00:45.24,0:00:45.36,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}your
+Dialogue: 0,0:00:45.36,0:00:45.88,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}diploma in
+Dialogue: 0,0:00:45.88,0:00:46.04,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}your
+Dialogue: 0,0:00:46.04,0:00:46.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}hand
+Dialogue: 0,0:00:46.84,0:00:47.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}A few
+Dialogue: 0,0:00:47.10,0:00:47.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}weeks
+Dialogue: 0,0:00:47.34,0:00:47.78,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}later
+Dialogue: 0,0:00:47.78,0:00:48.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the station
+Dialogue: 0,0:00:48.32,0:00:48.76,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}closes
+Dialogue: 0,0:00:48.76,0:00:49.40,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}forever
+Dialogue: 0,0:00:49.40,0:00:49.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}You see
+Dialogue: 0,0:00:49.86,0:00:50.34,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the company
+Dialogue: 0,0:00:50.34,0:00:50.76,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}had planned
+Dialogue: 0,0:00:50.76,0:00:51.08,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}to shut
+Dialogue: 0,0:00:51.08,0:00:51.58,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}it down
+Dialogue: 0,0:00:51.58,0:00:51.82,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}But a
+Dialogue: 0,0:00:51.82,0:00:52.20,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}student
+Dialogue: 0,0:00:52.20,0:00:52.46,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}still
+Dialogue: 0,0:00:52.46,0:00:52.82,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}needed it
+Dialogue: 0,0:00:52.82,0:00:53.06,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}to get
+Dialogue: 0,0:00:53.06,0:00:53.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}to school
+Dialogue: 0,0:00:53.64,0:00:53.94,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}so the
+Dialogue: 0,0:00:53.94,0:00:54.20,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}train
+Dialogue: 0,0:00:54.20,0:00:54.42,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}kept
+Dialogue: 0,0:00:54.42,0:00:54.92,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}coming
+Dialogue: 0,0:00:54.92,0:00:55.24,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}morning
+Dialogue: 0,0:00:55.24,0:00:55.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and evening
+Dialogue: 0,0:00:55.86,0:00:56.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}until
+Dialogue: 0,0:00:56.10,0:00:56.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}you didn't
+Dialogue: 0,0:00:56.50,0:00:56.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}need it
+Dialogue: 0,0:00:56.80,0:00:57.20,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}anymore
+Dialogue: 0,0:00:57.56,0:00:57.72,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}There
+Dialogue: 0,0:00:57.72,0:00:58.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}was no
+Dialogue: 0,0:00:58.10,0:00:58.62,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}speech
+Dialogue: 0,0:00:58.62,0:00:58.96,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}and no
+Dialogue: 0,0:00:58.96,0:00:59.66,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}ceremony
+Dialogue: 0,0:00:59.66,0:00:59.98,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}just a
+Dialogue: 0,0:00:59.98,0:01:00.28,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}train
+Dialogue: 0,0:01:00.28,0:01:00.50,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}that
+Dialogue: 0,0:01:00.50,0:01:00.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}never
+Dialogue: 0,0:01:00.80,0:01:01.20,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}forgot to
+Dialogue: 0,0:01:01.20,0:01:01.80,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}stop
+Dialogue: 0,0:01:01.80,0:01:02.10,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Because
+Dialogue: 0,0:01:02.10,0:01:02.64,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}sometimes
+Dialogue: 0,0:01:02.64,0:01:03.00,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the most
+Dialogue: 0,0:01:03.00,0:01:03.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}expensive
+Dialogue: 0,0:01:03.56,0:01:03.88,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}train in
+Dialogue: 0,0:01:03.88,0:01:04.32,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}the world
+Dialogue: 0,0:01:04.32,0:01:04.60,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}is the
+Dialogue: 0,0:01:04.60,0:01:04.86,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}one that
+Dialogue: 0,0:01:04.86,0:01:05.22,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}carries
+Dialogue: 0,0:01:05.22,0:01:05.56,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}only
+Dialogue: 0,0:01:05.56,0:01:06.36,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}one person
+Dialogue: 0,0:01:06.36,0:01:06.72,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Was this
+Dialogue: 0,0:01:06.72,0:01:07.12,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}a smart
+Dialogue: 0,0:01:07.12,0:01:07.76,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}decision
+Dialogue: 0,0:01:07.76,0:01:07.98,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}or a
+Dialogue: 0,0:01:07.98,0:01:08.38,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}waste of
+Dialogue: 0,0:01:08.38,0:01:08.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}money
+Dialogue: 0,0:01:08.84,0:01:09.18,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}Tell me
+Dialogue: 0,0:01:09.18,0:01:09.36,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}in the
+Dialogue: 0,0:01:09.36,0:01:09.84,W,,0,0,0,,{\pos(540,1250)\fscx88\fscy88\t(0,70,\fscx100\fscy100)}comments

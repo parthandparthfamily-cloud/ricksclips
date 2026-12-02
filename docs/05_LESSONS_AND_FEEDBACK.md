@@ -52,3 +52,12 @@ Every mistake that has already happened once, so it never happens twice.
 - **Skipping the gate.** "Go" means run the checklist first, then ship.
 - **EEVEE "Shadow buffer full".** Too many shadow-casting lamps on a 6 GB GPU. Raise `shadow_pool_size`, halve `shadow_resolution_scale`,
   and let only key lights cast shadows.
+
+## Added Dec 2026 ("The Train That Ran For One Passenger", cloud build)
+- **Furniture on the camera side of a set blocks every shot.** On a platform shot from the far side, lamps, clocks, name boards and fences sat between
+  the lens and the actors. Keep a clear "acting zone" (x 0.8–6 m on the platform) and put tall props outside it; open huts and doors toward the camera.
+- **Cards inside a train hide behind seat backs.** Keep backrests low (top under the seated head) or put the camera inside the bay.
+- **A wide 9:16 frame is only ±0.4–0.9 m wide at 3–4 m.** Aerials along a line must aim the look point at the target, not "down the track", or the target falls outside the frame.
+- **Cloud machines can't reach Mixkit/Pixabay/Freesound.** Real, licensed recordings are available from Ubuntu packages (OpenSFX, SuperTux, Tux Paint, LMMS…) via `apt-get download`; log the licences.
+- **Parallel swiftshader browsers don't speed up a cloud render** (4 cores are already saturated by one). Render one process; full-res is ~5–6 s/frame.
+- When the voice comes with word timings, don't re-time it with Whisper or trim silences: every shot is keyed to those timestamps.

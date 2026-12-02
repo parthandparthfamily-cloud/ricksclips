@@ -1,0 +1,11 @@
+<!doctype html><html><body style="margin:0;background:#9fc6e8"><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const c=document.getElementById('c'), g=c.getContext('2d');
+g.fillStyle='#bcd8ef'; g.fillRect(0,0,2400,1500); g.fillStyle='#f4f7fb'; g.fillRect(0,640,2400,110); g.fillRect(0,1390,2400,110);
+const row=(list,y)=>list.forEach(([k,o,label],i)=>{ g.save(); g.translate(130+i*265,y); g.scale(0.82,0.82); T.rick(g,T.castOf(k),o); g.restore();
+  g.font='bold 30px sans-serif'; g.fillStyle='#2e211d'; g.textAlign='center'; g.fillText(label,130+i*265,y+50); });
+row([['hero',{expr:'grin',L:'wave'},'YOU (15)'],['heroHat',{expr:'shock',R:{a:'hold',b:'hold',t:0},propR:'book2'},'YOU, winter'],['driver',{expr:'smile',R:'thumb'},'driver'],['mom',{expr:'beam',L:'wave'},'mom'],['grandpa',{expr:'think',R:'hold',propR:'shovel'},'grandpa'],['grandma',{expr:'laugh',L:'hip'},'grandma'],['boss',{expr:'nervous',R:'hold',propR:'stamp'},'rail boss'],['counter',{expr:'stern',R:'hold',propR:'calculator'},'accountant'],['aide',{expr:'shock',L:'point'},'aide']],640);
+row([['workerA',{expr:'bored',R:'holdUp',propR:'hammer'},'worker A'],['workerB',{expr:'smirk',L:'cross'},'worker B'],['classA',{expr:'beam',R:'up'},'classmate'],['classB',{expr:'grin',R:'thumb'},'classmate'],['classC',{expr:'smugsmile',L:'wave'},'classmate'],['teacher',{expr:'smile',R:'hold',propR:'diploma'},'teacher'],['hero',{expr:'smugsmile',R:'holdUp',propR:'diploma'},'YOU, graduation'],['heroHat',{expr:'nervous',R:'holdUp',propR:'umbrella'},'YOU, rain'],['driver',{expr:'neutral',pose:'stand',L:'hip'},'driver nod']],1390);
+window.ready=true;
+</script></body></html>
