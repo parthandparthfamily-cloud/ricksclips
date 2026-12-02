@@ -52,3 +52,10 @@ Every mistake that has already happened once, so it never happens twice.
 - **Skipping the gate.** "Go" means run the checklist first, then ship.
 - **EEVEE "Shadow buffer full".** Too many shadow-casting lamps on a 6 GB GPU. Raise `shadow_pool_size`, halve `shadow_resolution_scale`,
   and let only key lights cast shadows.
+
+## Added after "Skiplag" (Dec 2026)
+- `long` hairStyle draws behind the head and below it, so at card size it reads as a **beard**. For long-haired women use `pigtails`, `bun` or `curly`, and check the cast sheet before rendering.
+- Cloud containers may block Mixkit/Pixabay/Freesound entirely. Real CC0 sounds are still reachable through package registries: the `arcade` PyPI wheel (Kenney CC0 SFX + two free Anttis tracks) and the `com.mavrodiev.asset-library` npm package (Freesound CC0 recordings). Never fall back to synthesized sound.
+- Cloud stills/previews: 4 parallel swiftshader workers give the same total throughput as one (~1.5 s/frame at 1080x1920); a 75 s video is about an hour.
+- A camera fitted to follow an object (bag on a belt, toy plane) loses the hero: aim at the midpoint between the object and the character, not at the object.
+- 3D signs placed on a desk between the camera and the speaker hide the face. Put props beside the speaker, never on the camera-to-face line.

@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#f2c14e"><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import * as T from './toon.js'; import { CAST } from './cast.js';
+const ff = new FontFace('Lilita', 'url(LilitaOne.ttf)'); await ff.load(); document.fonts.add(ff);
+const c = document.getElementById('c'), g = c.getContext('2d'); g.fillStyle = '#f2c14e'; g.fillRect(0, 0, 2400, 1500);
+g.fillStyle = '#2e211d'; g.font = '64px Lilita'; g.fillText('SKIPLAG — NEW CAST (locked Ricks style)', 40, 80);
+const keys = Object.keys(CAST); keys.forEach((k, i) => { const col = i % 7, row = Math.floor(i / 7); const x = 170 + col * 330, y = 680 + row * 720;
+  g.save(); g.translate(x, y); g.scale(0.85, 0.85); T.rick(g, CAST[k].o, { ...CAST[k].opts }); g.restore();
+  g.fillStyle = '#2e211d'; g.font = '30px Lilita'; g.textAlign = 'center'; g.fillText(CAST[k].name, x, y + 50); g.textAlign = 'left'; });
+window.ready = true;
+</script></body></html>
