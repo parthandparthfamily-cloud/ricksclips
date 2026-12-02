@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#f0c35c"><canvas id="c" width="2600" height="1500"></canvas>
+<script type="module">
+import * as T from '../web/toon.js';
+const src = await (await fetch('../shed_cast.js')).text(); const CAST = new Function(src.slice(src.indexOf('export const CAST')).replace('export const CAST =', 'return'))();
+const c = document.getElementById('c'), g = c.getContext('2d');
+g.fillStyle = '#f0c35c'; g.fillRect(0, 0, c.width, c.height);
+const keys = Object.keys(CAST); const per = 7;
+keys.forEach((k, i) => { const C = CAST[k]; const x = 190 + (i % per) * 360, y = 640 + Math.floor(i / per) * 720;
+  g.save(); g.translate(x, y); g.scale(0.82, 0.82);
+  if (C.cat) { g.scale(1.3, 1.3); T.cat(g, { t: 0.2 }); } else T.rick(g, C.o, C.opts);
+  g.restore(); g.fillStyle = '#2e211d'; g.font = 'bold 30px sans-serif'; g.textAlign = 'center'; g.fillText(C.name, x, y + 60); });
+g.font = 'bold 54px sans-serif'; g.textAlign = 'left'; g.fillText('THE SHED — new cast (Ricks locked style)', 40, 70);
+window.ready = true;
+</script></body></html>
