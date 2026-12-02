@@ -61,3 +61,4 @@ Every mistake that has already happened once, so it never happens twice.
 - **Cloud machines can't reach Mixkit/Pixabay/Freesound.** Real, licensed recordings are available from Ubuntu packages (OpenSFX, SuperTux, Tux Paint, LMMS…) via `apt-get download`; log the licences.
 - **Parallel swiftshader browsers don't speed up a cloud render** (4 cores are already saturated by one). Render one process; full-res is ~5–6 s/frame.
 - When the voice comes with word timings, don't re-time it with Whisper or trim silences: every shot is keyed to those timestamps.
+- A single cloud background job is capped at 2 h, which is less than a 2100-frame full-res render. Render in ranges (`render_cloud.sh A-B`, RESUME=1 skips finished frames) and rerun qa_motion on the final mp4.
