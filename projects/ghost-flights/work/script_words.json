@@ -1,0 +1,2290 @@
+{
+ 
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.12,
+      "end": 0.3
+    },
+    {
+      "word": "winter",
+      "start": 0.4,
+      "end": 0.7
+    },
+    {
+      "word": "airlines",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "word": "fly",
+      "start": 1.42,
+      "end": 1.58
+    },
+    {
+      "word": "planes",
+      "start": 1.7,
+      "end": 2.0
+    },
+    {
+      "word": "with",
+      "start": 2.04,
+      "end": 2.14
+    },
+    {
+      "word": "almost",
+      "start": 2.28,
+      "end": 2.54
+    },
+    {
+      "word": "nobody",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "on",
+      "start": 3.16,
+      "end": 3.22
+    },
+    {
+      "word": "them",
+      "start": 3.28,
+      "end": 3.4
+    },
+    {
+      "word": "Not",
+      "start": 3.66,
+      "end": 3.82
+    },
+    {
+      "word": "by",
+      "start": 3.86,
+      "end": 3.98
+    },
+    {
+      "word": "accident",
+      "start": 4.1,
+      "end": 4.46
+    },
+    {
+      "word": "On",
+      "start": 4.74,
+      "end": 4.8
+    },
+    {
+      "word": "purpose",
+      "start": 4.88,
+      "end": 5.26
+    },
+    {
+      "word": "Imagine",
+      "start": 5.54,
+      "end": 5.88
+    },
+    {
+      "word": "you're",
+      "start": 5.9,
+      "end": 6.06
+    },
+    {
+      "word": "a",
+      "start": 6.08,
+      "end": 6.12
+    },
+    {
+      "word": "pilot",
+      "start": 6.16,
+      "end": 6.5
+    },
+    {
+      "word": "It's",
+      "start": 6.7,
+      "end": 6.8
+    },
+    {
+      "word": "six",
+      "start": 6.86,
+      "end": 7.0
+    },
+    {
+      "word": "in",
+      "start": 7.1,
+      "end": 7.14
+    },
+    {
+      "word": "the",
+      "start": 7.2,
+      "end": 7.26
+    },
+    {
+      "word": "morning",
+      "start": 7.3,
+      "end": 7.54
+    },
+    {
+      "word": "in",
+      "start": 7.58,
+      "end": 7.62
+    },
+    {
+      "word": "Frankfurt",
+      "start": 7.72,
+      "end": 8.12
+    },
+    {
+      "word": "snow",
+      "start": 8.36,
+      "end": 8.58
+    },
+    {
+      "word": "on",
+      "start": 8.66,
+      "end": 8.7
+    },
+    {
+      "word": "the",
+      "start": 8.76,
+      "end": 8.82
+    },
+    {
+      "word": "wings",
+      "start": 8.88,
+      "end": 9.14
+    },
+    {
+      "word": "and",
+      "start": 9.3,
+      "end": 9.38
+    },
+    {
+      "word": "you",
+      "start": 9.4,
+      "end": 9.48
+    },
+    {
+      "word": "walk",
+      "start": 9.54,
+      "end": 9.7
+    },
+    {
+      "word": "down",
+      "start": 9.78,
+      "end": 9.92
+    },
+    {
+      "word": "the",
+      "start": 9.96,
+      "end": 10.02
+    },
+    {
+      "word": "jet",
+      "start": 10.08,
+      "end": 10.26
+    },
+    {
+      "word": "bridge",
+      "start": 10.3,
+      "end": 10.54
+    },
+    {
+      "word": "into",
+      "start": 10.6,
+      "end": 10.72
+    },
+    {
+      "word": "a",
+      "start": 10.8,
+      "end": 10.82
+    },
+    {
+      "word": "plane",
+      "start": 10.88,
+      "end": 11.1
+    },
+    {
+      "word": "with",
+      "start": 11.16,
+      "end": 11.26
+    },
+    {
+      "word": "a",
+      "start": 11.32,
+      "end": 11.34
+    },
+    {
+      "word": "hundred",
+      "start": 11.4,
+      "end": 11.64
+    },
+    {
+      "word": "and",
+      "start": 11.68,
+      "end": 11.76
+    },
+    {
+      "word": "eighty",
+      "start": 11.86,
+      "end": 12.08
+    },
+    {
+      "word": "seats",
+      "start": 12.16,
+      "end": 12.44
+    },
+    {
+      "word": "And",
+      "start": 12.66,
+      "end": 12.74
+    },
+    {
+      "word": "they're",
+      "start": 12.76,
+      "end": 12.94
+    },
+    {
+      "word": "empty",
+      "start": 13.04,
+      "end": 13.26
+    },
+    {
+      "word": "No",
+      "start": 13.52,
+      "end": 13.62
+    },
+    {
+      "word": "crying",
+      "start": 13.72,
+      "end": 14.0
+    },
+    {
+      "word": "babies",
+      "start": 14.06,
+      "end": 14.42
+    },
+    {
+      "word": "No",
+      "start": 14.94,
+      "end": 15.02
+    },
+    {
+      "word": "one",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "word": "fighting",
+      "start": 15.26,
+      "end": 15.52
+    },
+    {
+      "word": "over",
+      "start": 15.56,
+      "end": 15.68
+    },
+    {
+      "word": "the",
+      "start": 15.72,
+      "end": 15.82
+    },
+    {
+      "word": "armrest",
+      "start": 15.9,
+      "end": 16.26
+    },
+    {
+      "word": "Just",
+      "start": 16.52,
+      "end": 16.7
+    },
+    {
+      "word": "you",
+      "start": 16.78,
+      "end": 16.92
+    },
+    {
+      "word": "your",
+      "start": 17.16,
+      "end": 17.3
+    },
+    {
+      "word": "co-pilot",
+      "start": 17.34,
+      "end": 17.88
+    },
+    {
+      "word": "and",
+      "start": 18.0,
+      "end": 18.08
+    },
+    {
+      "word": "a",
+      "start": 18.12,
+      "end": 18.14
+    },
+    {
+      "word": "cabin",
+      "start": 18.2,
+      "end": 18.48
+    },
+    {
+      "word": "crew",
+      "start": 18.56,
+      "end": 18.74
+    },
+    {
+      "word": "with",
+      "start": 18.8,
+      "end": 18.92
+    },
+    {
+      "word": "absolutely",
+      "start": 19.12,
+      "end": 19.62
+    },
+    {
+      "word": "nothing",
+      "start": 19.72,
+      "end": 20.0
+    },
+    {
+      "word": "to",
+      "start": 20.04,
+      "end": 20.1
+    },
+    {
+      "word": "do",
+      "start": 20.16,
+      "end": 20.28
+    },
+    {
+      "word": "You",
+      "start": 20.68,
+      "end": 20.78
+    },
+    {
+      "word": "take",
+      "start": 20.86,
+      "end": 21.04
+    },
+    {
+      "word": "off",
+      "start": 21.14,
+      "end": 21.26
+    },
+    {
+      "word": "anyway",
+      "start": 21.34,
+      "end": 21.66
+    },
+    {
+      "word": "Full",
+      "start": 21.94,
+      "end": 22.12
+    },
+    {
+      "word": "fuel",
+      "start": 22.2,
+      "end": 22.46
+    },
+    {
+      "word": "Full",
+      "start": 22.72,
+      "end": 22.9
+    },
+    {
+      "word": "crew",
+      "start": 22.96,
+      "end": 23.18
+    },
+    {
+      "word": "Destination",
+      "start": 23.52,
+      "end": 24.14
+    },
+    {
+      "word": "Brussels",
+      "start": 24.38,
+      "end": 24.82
+    },
+    {
+      "word": "You",
+      "start": 25.06,
+      "end": 25.18
+    },
+    {
+      "word": "land",
+      "start": 25.26,
+      "end": 25.5
+    },
+    {
+      "word": "you",
+      "start": 25.7,
+      "end": 25.78
+    },
+    {
+      "word": "turn",
+      "start": 25.86,
+      "end": 26.02
+    },
+    {
+      "word": "around",
+      "start": 26.08,
+      "end": 26.36
+    },
+    {
+      "word": "and",
+      "start": 26.5,
+      "end": 26.58
+    },
+    {
+      "word": "you",
+      "start": 26.62,
+      "end": 26.68
+    },
+    {
+      "word": "fly",
+      "start": 26.78,
+      "end": 26.96
+    },
+    {
+      "word": "back",
+      "start": 27.04,
+      "end": 27.26
+    },
+    {
+      "word": "Tomorrow",
+      "start": 27.52,
+      "end": 27.94
+    },
+    {
+      "word": "you'll",
+      "start": 28.12,
+      "end": 28.3
+    },
+    {
+      "word": "do",
+      "start": 28.32,
+      "end": 28.4
+    },
+    {
+      "word": "it",
+      "start": 28.46,
+      "end": 28.52
+    },
+    {
+      "word": "again",
+      "start": 28.56,
+      "end": 28.8
+    },
+    {
+      "word": "At",
+      "start": 29.18,
+      "end": 29.22
+    },
+    {
+      "word": "first",
+      "start": 29.32,
+      "end": 29.58
+    },
+    {
+      "word": "it's",
+      "start": 29.84,
+      "end": 29.96
+    },
+    {
+      "word": "paradise",
+      "start": 30.02,
+      "end": 30.5
+    },
+    {
+      "word": "The",
+      "start": 31.08,
+      "end": 31.16
+    },
+    {
+      "word": "smoothest",
+      "start": 31.24,
+      "end": 31.64
+    },
+    {
+      "word": "shift",
+      "start": 31.68,
+      "end": 31.9
+    },
+    {
+      "word": "of",
+      "start": 31.96,
+      "end": 32.0
+    },
+    {
+      "word": "your",
+      "start": 32.04,
+      "end": 32.16
+    },
+    {
+      "word": "career",
+      "start": 32.2,
+      "end": 32.5
+    },
+    {
+      "word": "The",
+      "start": 32.76,
+      "end": 32.82
+    },
+    {
+      "word": "flight",
+      "start": 32.88,
+      "end": 33.1
+    },
+    {
+      "word": "attendants",
+      "start": 33.14,
+      "end": 33.5
+    },
+    {
+      "word": "play",
+      "start": 33.58,
+      "end": 33.72
+    },
+    {
+      "word": "cards",
+      "start": 33.8,
+      "end": 34.08
+    },
+    {
+      "word": "in",
+      "start": 34.12,
+      "end": 34.16
+    },
+    {
+      "word": "business",
+      "start": 34.26,
+      "end": 34.6
+    },
+    {
+      "word": "class",
+      "start": 34.64,
+      "end": 34.94
+    },
+    {
+      "word": "Somebody",
+      "start": 35.24,
+      "end": 35.54
+    },
+    {
+      "word": "lies",
+      "start": 35.62,
+      "end": 35.84
+    },
+    {
+      "word": "down",
+      "start": 35.9,
+      "end": 36.08
+    },
+    {
+      "word": "across",
+      "start": 36.16,
+      "end": 36.44
+    },
+    {
+      "word": "an",
+      "start": 36.48,
+      "end": 36.52
+    },
+    {
+      "word": "entire",
+      "start": 36.58,
+      "end": 36.94
+    },
+    {
+      "word": "row",
+      "start": 37.0,
+      "end": 37.18
+    },
+    {
+      "word": "and",
+      "start": 37.3,
+      "end": 37.38
+    },
+    {
+      "word": "takes",
+      "start": 37.42,
+      "end": 37.6
+    },
+    {
+      "word": "a",
+      "start": 37.68,
+      "end": 37.7
+    },
+    {
+      "word": "selfie",
+      "start": 37.76,
+      "end": 38.1
+    },
+    {
+      "word": "You",
+      "start": 38.28,
+      "end": 38.38
+    },
+    {
+      "word": "make",
+      "start": 38.44,
+      "end": 38.56
+    },
+    {
+      "word": "the",
+      "start": 38.62,
+      "end": 38.7
+    },
+    {
+      "word": "safety",
+      "start": 38.76,
+      "end": 39.06
+    },
+    {
+      "word": "announcement",
+      "start": 39.1,
+      "end": 39.54
+    },
+    {
+      "word": "to",
+      "start": 39.58,
+      "end": 39.64
+    },
+    {
+      "word": "a",
+      "start": 39.72,
+      "end": 39.74
+    },
+    {
+      "word": "cabin",
+      "start": 39.8,
+      "end": 40.08
+    },
+    {
+      "word": "full",
+      "start": 40.14,
+      "end": 40.28
+    },
+    {
+      "word": "of",
+      "start": 40.32,
+      "end": 40.36
+    },
+    {
+      "word": "empty",
+      "start": 40.5,
+      "end": 40.7
+    },
+    {
+      "word": "headrests",
+      "start": 40.76,
+      "end": 41.24
+    },
+    {
+      "word": "and",
+      "start": 41.46,
+      "end": 41.52
+    },
+    {
+      "word": "honestly",
+      "start": 41.62,
+      "end": 42.04
+    },
+    {
+      "word": "Best-behaved",
+      "start": 42.32,
+      "end": 42.94
+    },
+    {
+      "word": "passengers",
+      "start": 43.0,
+      "end": 43.5
+    },
+    {
+      "word": "you've",
+      "start": 43.52,
+      "end": 43.68
+    },
+    {
+      "word": "ever",
+      "start": 43.72,
+      "end": 43.86
+    },
+    {
+      "word": "had",
+      "start": 43.92,
+      "end": 44.1
+    },
+    {
+      "word": "But",
+      "start": 44.56,
+      "end": 44.66
+    },
+    {
+      "word": "then",
+      "start": 44.68,
+      "end": 44.78
+    },
+    {
+      "word": "you",
+      "start": 44.82,
+      "end": 44.92
+    },
+    {
+      "word": "start",
+      "start": 44.98,
+      "end": 45.16
+    },
+    {
+      "word": "doing",
+      "start": 45.2,
+      "end": 45.4
+    },
+    {
+      "word": "the",
+      "start": 45.44,
+      "end": 45.5
+    },
+    {
+      "word": "maths",
+      "start": 45.58,
+      "end": 45.88
+    },
+    {
+      "word": "Every",
+      "start": 46.22,
+      "end": 46.4
+    },
+    {
+      "word": "flight",
+      "start": 46.48,
+      "end": 46.72
+    },
+    {
+      "word": "burns",
+      "start": 46.78,
+      "end": 47.04
+    },
+    {
+      "word": "tonnes",
+      "start": 47.16,
+      "end": 47.42
+    },
+    {
+      "word": "of",
+      "start": 47.48,
+      "end": 47.52
+    },
+    {
+      "word": "fuel",
+      "start": 47.6,
+      "end": 47.86
+    },
+    {
+      "word": "Salaries",
+      "start": 48.14,
+      "end": 48.62
+    },
+    {
+      "word": "landing",
+      "start": 48.9,
+      "end": 49.22
+    },
+    {
+      "word": "fees",
+      "start": 49.28,
+      "end": 49.52
+    },
+    {
+      "word": "airport",
+      "start": 49.8,
+      "end": 50.1
+    },
+    {
+      "word": "charges",
+      "start": 50.16,
+      "end": 50.56
+    },
+    {
+      "word": "All",
+      "start": 50.86,
+      "end": 50.98
+    },
+    {
+      "word": "paid",
+      "start": 51.04,
+      "end": 51.3
+    },
+    {
+      "word": "For",
+      "start": 51.52,
+      "end": 51.62
+    },
+    {
+      "word": "no",
+      "start": 51.7,
+      "end": 51.8
+    },
+    {
+      "word": "one",
+      "start": 51.92,
+      "end": 52.0
+    },
+    {
+      "word": "And",
+      "start": 52.22,
+      "end": 52.3
+    },
+    {
+      "word": "you're",
+      "start": 52.32,
+      "end": 52.48
+    },
+    {
+      "word": "not",
+      "start": 52.5,
+      "end": 52.6
+    },
+    {
+      "word": "the",
+      "start": 52.62,
+      "end": 52.72
+    },
+    {
+      "word": "only",
+      "start": 52.8,
+      "end": 52.96
+    },
+    {
+      "word": "one",
+      "start": 53.08,
+      "end": 53.16
+    },
+    {
+      "word": "Across",
+      "start": 53.42,
+      "end": 53.7
+    },
+    {
+      "word": "the",
+      "start": 53.76,
+      "end": 53.82
+    },
+    {
+      "word": "company",
+      "start": 53.88,
+      "end": 54.2
+    },
+    {
+      "word": "there",
+      "start": 54.34,
+      "end": 54.46
+    },
+    {
+      "word": "are",
+      "start": 54.5,
+      "end": 54.58
+    },
+    {
+      "word": "thousands",
+      "start": 54.64,
+      "end": 55.06
+    },
+    {
+      "word": "of",
+      "start": 55.1,
+      "end": 55.14
+    },
+    {
+      "word": "flights",
+      "start": 55.2,
+      "end": 55.48
+    },
+    {
+      "word": "just",
+      "start": 55.64,
+      "end": 55.82
+    },
+    {
+      "word": "like",
+      "start": 55.88,
+      "end": 56.04
+    },
+    {
+      "word": "yours",
+      "start": 56.08,
+      "end": 56.38
+    },
+    {
+      "word": "drifting",
+      "start": 56.62,
+      "end": 56.98
+    },
+    {
+      "word": "across",
+      "start": 57.02,
+      "end": 57.3
+    },
+    {
+      "word": "Europe",
+      "start": 57.42,
+      "end": 57.64
+    },
+    {
+      "word": "all",
+      "start": 57.8,
+      "end": 57.9
+    },
+    {
+      "word": "winter",
+      "start": 57.98,
+      "end": 58.22
+    },
+    {
+      "word": "like",
+      "start": 58.28,
+      "end": 58.44
+    },
+    {
+      "word": "ghosts",
+      "start": 58.52,
+      "end": 58.88
+    },
+    {
+      "word": "So",
+      "start": 59.44,
+      "end": 59.52
+    },
+    {
+      "word": "you",
+      "start": 59.58,
+      "end": 59.66
+    },
+    {
+      "word": "ask",
+      "start": 59.76,
+      "end": 59.86
+    },
+    {
+      "word": "your",
+      "start": 59.92,
+      "end": 60.04
+    },
+    {
+      "word": "captain",
+      "start": 60.06,
+      "end": 60.38
+    },
+    {
+      "word": "the",
+      "start": 60.44,
+      "end": 60.52
+    },
+    {
+      "word": "obvious",
+      "start": 60.68,
+      "end": 60.96
+    },
+    {
+      "word": "question",
+      "start": 61.02,
+      "end": 61.4
+    },
+    {
+      "word": "Why",
+      "start": 61.76,
+      "end": 61.9
+    },
+    {
+      "word": "are",
+      "start": 61.96,
+      "end": 62.06
+    },
+    {
+      "word": "we",
+      "start": 62.1,
+      "end": 62.16
+    },
+    {
+      "word": "doing",
+      "start": 62.24,
+      "end": 62.46
+    },
+    {
+      "word": "this",
+      "start": 62.52,
+      "end": 62.68
+    },
+    {
+      "word": "And",
+      "start": 62.96,
+      "end": 63.04
+    },
+    {
+      "word": "he",
+      "start": 63.08,
+      "end": 63.12
+    },
+    {
+      "word": "points",
+      "start": 63.2,
+      "end": 63.42
+    },
+    {
+      "word": "out",
+      "start": 63.48,
+      "end": 63.58
+    },
+    {
+      "word": "the",
+      "start": 63.6,
+      "end": 63.68
+    },
+    {
+      "word": "window",
+      "start": 63.74,
+      "end": 64.0
+    },
+    {
+      "word": "Not",
+      "start": 64.3,
+      "end": 64.46
+    },
+    {
+      "word": "at",
+      "start": 64.5,
+      "end": 64.54
+    },
+    {
+      "word": "the",
+      "start": 64.58,
+      "end": 64.66
+    },
+    {
+      "word": "sky",
+      "start": 64.7,
+      "end": 64.96
+    },
+    {
+      "word": "At",
+      "start": 65.26,
+      "end": 65.32
+    },
+    {
+      "word": "the",
+      "start": 65.36,
+      "end": 65.44
+    },
+    {
+      "word": "runway",
+      "start": 65.5,
+      "end": 65.86
+    },
+    {
+      "word": "You",
+      "start": 66.1,
+      "end": 66.18
+    },
+    {
+      "word": "see",
+      "start": 66.24,
+      "end": 66.38
+    },
+    {
+      "word": "the",
+      "start": 66.58,
+      "end": 66.66
+    },
+    {
+      "word": "plane",
+      "start": 66.72,
+      "end": 66.94
+    },
+    {
+      "word": "was",
+      "start": 66.98,
+      "end": 67.1
+    },
+    {
+      "word": "never",
+      "start": 67.18,
+      "end": 67.36
+    },
+    {
+      "word": "the",
+      "start": 67.42,
+      "end": 67.48
+    },
+    {
+      "word": "valuable",
+      "start": 67.52,
+      "end": 67.92
+    },
+    {
+      "word": "thing",
+      "start": 67.98,
+      "end": 68.18
+    },
+    {
+      "word": "The",
+      "start": 68.42,
+      "end": 68.5
+    },
+    {
+      "word": "valuable",
+      "start": 68.56,
+      "end": 68.96
+    },
+    {
+      "word": "thing",
+      "start": 69.0,
+      "end": 69.2
+    },
+    {
+      "word": "is",
+      "start": 69.34,
+      "end": 69.4
+    },
+    {
+      "word": "the",
+      "start": 69.46,
+      "end": 69.54
+    },
+    {
+      "word": "time",
+      "start": 69.6,
+      "end": 69.8
+    },
+    {
+      "word": "you",
+      "start": 69.84,
+      "end": 69.92
+    },
+    {
+      "word": "took",
+      "start": 70.0,
+      "end": 70.14
+    },
+    {
+      "word": "off",
+      "start": 70.3,
+      "end": 70.42
+    },
+    {
+      "word": "Big",
+      "start": 70.7,
+      "end": 70.84
+    },
+    {
+      "word": "airports",
+      "start": 70.92,
+      "end": 71.3
+    },
+    {
+      "word": "like",
+      "start": 71.36,
+      "end": 71.5
+    },
+    {
+      "word": "Frankfurt",
+      "start": 71.58,
+      "end": 72.0
+    },
+    {
+      "word": "and",
+      "start": 72.12,
+      "end": 72.18
+    },
+    {
+      "word": "London",
+      "start": 72.24,
+      "end": 72.5
+    },
+    {
+      "word": "Heathrow",
+      "start": 72.54,
+      "end": 72.9
+    },
+    {
+      "word": "are",
+      "start": 73.02,
+      "end": 73.1
+    },
+    {
+      "word": "completely",
+      "start": 73.14,
+      "end": 73.62
+    },
+    {
+      "word": "full",
+      "start": 73.68,
+      "end": 73.9
+    },
+    {
+      "word": "Every",
+      "start": 74.52,
+      "end": 74.7
+    },
+    {
+      "word": "takeoff",
+      "start": 74.8,
+      "end": 75.24
+    },
+    {
+      "word": "and",
+      "start": 75.42,
+      "end": 75.48
+    },
+    {
+      "word": "every",
+      "start": 75.64,
+      "end": 75.82
+    },
+    {
+      "word": "landing",
+      "start": 75.9,
+      "end": 76.22
+    },
+    {
+      "word": "happens",
+      "start": 76.32,
+      "end": 76.64
+    },
+    {
+      "word": "in",
+      "start": 76.7,
+      "end": 76.74
+    },
+    {
+      "word": "a",
+      "start": 76.8,
+      "end": 76.82
+    },
+    {
+      "word": "tiny",
+      "start": 76.9,
+      "end": 77.2
+    },
+    {
+      "word": "window",
+      "start": 77.28,
+      "end": 77.54
+    },
+    {
+      "word": "called",
+      "start": 77.64,
+      "end": 77.82
+    },
+    {
+      "word": "a",
+      "start": 77.86,
+      "end": 77.9
+    },
+    {
+      "word": "slot",
+      "start": 77.96,
+      "end": 78.26
+    },
+    {
+      "word": "And",
+      "start": 78.44,
+      "end": 78.52
+    },
+    {
+      "word": "slots",
+      "start": 78.6,
+      "end": 78.88
+    },
+    {
+      "word": "are",
+      "start": 78.94,
+      "end": 79.02
+    },
+    {
+      "word": "so",
+      "start": 79.08,
+      "end": 79.2
+    },
+    {
+      "word": "rare",
+      "start": 79.32,
+      "end": 79.54
+    },
+    {
+      "word": "that",
+      "start": 79.66,
+      "end": 79.76
+    },
+    {
+      "word": "a",
+      "start": 79.82,
+      "end": 79.84
+    },
+    {
+      "word": "pair",
+      "start": 79.88,
+      "end": 80.08
+    },
+    {
+      "word": "of",
+      "start": 80.12,
+      "end": 80.16
+    },
+    {
+      "word": "them",
+      "start": 80.22,
+      "end": 80.32
+    },
+    {
+      "word": "at",
+      "start": 80.38,
+      "end": 80.42
+    },
+    {
+      "word": "Heathrow",
+      "start": 80.48,
+      "end": 80.86
+    },
+    {
+      "word": "can",
+      "start": 80.92,
+      "end": 81.02
+    },
+    {
+      "word": "sell",
+      "start": 81.1,
+      "end": 81.26
+    },
+    {
+      "word": "for",
+      "start": 81.3,
+      "end": 81.42
+    },
+    {
+      "word": "tens",
+      "start": 81.52,
+      "end": 81.78
+    },
+    {
+      "word": "of",
+      "start": 81.84,
+      "end": 81.88
+    },
+    {
+      "word": "millions",
+      "start": 82.0,
+      "end": 82.34
+    },
+    {
+      "word": "of",
+      "start": 82.38,
+      "end": 82.42
+    },
+    {
+      "word": "dollars",
+      "start": 82.5,
+      "end": 82.86
+    },
+    {
+      "word": "Airlines",
+      "start": 83.18,
+      "end": 83.56
+    },
+    {
+      "word": "guard",
+      "start": 83.62,
+      "end": 83.78
+    },
+    {
+      "word": "them",
+      "start": 83.84,
+      "end": 83.94
+    },
+    {
+      "word": "like",
+      "start": 84.0,
+      "end": 84.14
+    },
+    {
+      "word": "gold",
+      "start": 84.22,
+      "end": 84.48
+    },
+    {
+      "word": "But",
+      "start": 84.68,
+      "end": 84.76
+    },
+    {
+      "word": "there's",
+      "start": 84.8,
+      "end": 84.98
+    },
+    {
+      "word": "a",
+      "start": 85.02,
+      "end": 85.04
+    },
+    {
+      "word": "catch",
+      "start": 85.1,
+      "end": 85.38
+    },
+    {
+      "word": "It's",
+      "start": 85.64,
+      "end": 85.74
+    },
+    {
+      "word": "called",
+      "start": 85.78,
+      "end": 85.98
+    },
+    {
+      "word": "use",
+      "start": 86.18,
+      "end": 86.32
+    },
+    {
+      "word": "it",
+      "start": 86.36,
+      "end": 86.42
+    },
+    {
+      "word": "or",
+      "start": 86.52,
+      "end": 86.58
+    },
+    {
+      "word": "lose",
+      "start": 86.66,
+      "end": 86.88
+    },
+    {
+      "word": "it",
+      "start": 86.94,
+      "end": 87.0
+    },
+    {
+      "word": "In",
+      "start": 87.46,
+      "end": 87.5
+    },
+    {
+      "word": "Europe",
+      "start": 87.64,
+      "end": 87.88
+    },
+    {
+      "word": "an",
+      "start": 88.04,
+      "end": 88.1
+    },
+    {
+      "word": "airline",
+      "start": 88.24,
+      "end": 88.56
+    },
+    {
+      "word": "normally",
+      "start": 88.62,
+      "end": 88.96
+    },
+    {
+      "word": "has",
+      "start": 89.0,
+      "end": 89.14
+    },
+    {
+      "word": "to",
+      "start": 89.2,
+      "end": 89.26
+    },
+    {
+      "word": "fly",
+      "start": 89.32,
+      "end": 89.52
+    },
+    {
+      "word": "at",
+      "start": 89.58,
+      "end": 89.64
+    },
+    {
+      "word": "least",
+      "start": 89.7,
+      "end": 89.9
+    },
+    {
+      "word": "eighty",
+      "start": 90.06,
+      "end": 90.24
+    },
+    {
+      "word": "percent",
+      "start": 90.28,
+      "end": 90.6
+    },
+    {
+      "word": "of",
+      "start": 90.64,
+      "end": 90.68
+    },
+    {
+      "word": "its",
+      "start": 90.74,
+      "end": 90.82
+    },
+    {
+      "word": "scheduled",
+      "start": 90.86,
+      "end": 91.22
+    },
+    {
+      "word": "slots",
+      "start": 91.28,
+      "end": 91.6
+    },
+    {
+      "word": "If",
+      "start": 91.86,
+      "end": 91.9
+    },
+    {
+      "word": "it",
+      "start": 91.98,
+      "end": 92.02
+    },
+    {
+      "word": "doesn't",
+      "start": 92.08,
+      "end": 92.38
+    },
+    {
+      "word": "those",
+      "start": 92.58,
+      "end": 92.76
+    },
+    {
+      "word": "slots",
+      "start": 92.8,
+      "end": 93.08
+    },
+    {
+      "word": "can",
+      "start": 93.12,
+      "end": 93.22
+    },
+    {
+      "word": "be",
+      "start": 93.26,
+      "end": 93.34
+    },
+    {
+      "word": "handed",
+      "start": 93.4,
+      "end": 93.64
+    },
+    {
+      "word": "to",
+      "start": 93.7,
+      "end": 93.76
+    },
+    {
+      "word": "a",
+      "start": 93.86,
+      "end": 93.88
+    },
+    {
+      "word": "rival",
+      "start": 93.96,
+      "end": 94.24
+    },
+    {
+      "word": "Maybe",
+      "start": 94.46,
+      "end": 94.68
+    },
+    {
+      "word": "forever",
+      "start": 94.76,
+      "end": 95.14
+    },
+    {
+      "word": "So",
+      "start": 95.4,
+      "end": 95.48
+    },
+    {
+      "word": "when",
+      "start": 95.52,
+      "end": 95.64
+    },
+    {
+      "word": "passengers",
+      "start": 95.7,
+      "end": 96.18
+    },
+    {
+      "word": "stop",
+      "start": 96.22,
+      "end": 96.44
+    },
+    {
+      "word": "showing",
+      "start": 96.52,
+      "end": 96.78
+    },
+    {
+      "word": "up",
+      "start": 96.88,
+      "end": 96.92
+    },
+    {
+      "word": "because",
+      "start": 97.1,
+      "end": 97.3
+    },
+    {
+      "word": "of",
+      "start": 97.34,
+      "end": 97.38
+    },
+    {
+      "word": "a",
+      "start": 97.44,
+      "end": 97.46
+    },
+    {
+      "word": "pandemic",
+      "start": 97.5,
+      "end": 97.96
+    },
+    {
+      "word": "a",
+      "start": 98.24,
+      "end": 98.26
+    },
+    {
+      "word": "strike",
+      "start": 98.34,
+      "end": 98.66
+    },
+    {
+      "word": "a",
+      "start": 98.94,
+      "end": 98.96
+    },
+    {
+      "word": "bad",
+      "start": 99.02,
+      "end": 99.22
+    },
+    {
+      "word": "season",
+      "start": 99.32,
+      "end": 99.62
+    },
+    {
+      "word": "the",
+      "start": 99.84,
+      "end": 99.92
+    },
+    {
+      "word": "airline",
+      "start": 100.02,
+      "end": 100.34
+    },
+    {
+      "word": "has",
+      "start": 100.38,
+      "end": 100.48
+    },
+    {
+      "word": "two",
+      "start": 100.6,
+      "end": 100.72
+    },
+    {
+      "word": "choices",
+      "start": 100.82,
+      "end": 101.22
+    },
+    {
+      "word": "Cancel",
+      "start": 101.76,
+      "end": 102.06
+    },
+    {
+      "word": "the",
+      "start": 102.12,
+      "end": 102.18
+    },
+    {
+      "word": "flights",
+      "start": 102.24,
+      "end": 102.54
+    },
+    {
+      "word": "and",
+      "start": 102.62,
+      "end": 102.68
+    },
+    {
+      "word": "lose",
+      "start": 102.76,
+      "end": 102.94
+    },
+    {
+      "word": "the",
+      "start": 103.0,
+      "end": 103.08
+    },
+    {
+      "word": "slots",
+      "start": 103.12,
+      "end": 103.46
+    },
+    {
+      "word": "Or",
+      "start": 103.74,
+      "end": 103.8
+    },
+    {
+      "word": "fly",
+      "start": 103.9,
+      "end": 104.06
+    },
+    {
+      "word": "them",
+      "start": 104.14,
+      "end": 104.24
+    },
+    {
+      "word": "anyway",
+      "start": 104.3,
+      "end": 104.6
+    },
+    {
+      "word": "Empty",
+      "start": 104.9,
+      "end": 105.14
+    },
+    {
+      "word": "And",
+      "start": 105.48,
+      "end": 105.54
+    },
+    {
+      "word": "that's",
+      "start": 105.58,
+      "end": 105.76
+    },
+    {
+      "word": "exactly",
+      "start": 105.82,
+      "end": 106.28
+    },
+    {
+      "word": "what",
+      "start": 106.32,
+      "end": 106.42
+    },
+    {
+      "word": "happened",
+      "start": 106.48,
+      "end": 106.78
+    },
+    {
+      "word": "In",
+      "start": 106.96,
+      "end": 107.0
+    },
+    {
+      "word": "the",
+      "start": 107.04,
+      "end": 107.12
+    },
+    {
+      "word": "winter",
+      "start": 107.16,
+      "end": 107.42
+    },
+    {
+      "word": "of",
+      "start": 107.48,
+      "end": 107.52
+    },
+    {
+      "word": "2021",
+      "start": 107.58,
+      "end": 108.34
+    },
+    {
+      "word": "the",
+      "start": 108.54,
+      "end": 108.62
+    },
+    {
+      "word": "boss",
+      "start": 108.68,
+      "end": 108.92
+    },
+    {
+      "word": "of",
+      "start": 108.98,
+      "end": 109.02
+    },
+    {
+      "word": "Lufthansa",
+      "start": 109.08,
+      "end": 109.62
+    },
+    {
+      "word": "admitted",
+      "start": 109.8,
+      "end": 110.12
+    },
+    {
+      "word": "his",
+      "start": 110.16,
+      "end": 110.28
+    },
+    {
+      "word": "airline",
+      "start": 110.38,
+      "end": 110.7
+    },
+    {
+      "word": "would",
+      "start": 110.74,
+      "end": 110.88
+    },
+    {
+      "word": "run",
+      "start": 110.92,
+      "end": 111.04
+    },
+    {
+      "word": "around",
+      "start": 111.1,
+      "end": 111.32
+    },
+    {
+      "word": "eighteen",
+      "start": 111.48,
+      "end": 111.8
+    },
+    {
+      "word": "thousand",
+      "start": 111.9,
+      "end": 112.28
+    },
+    {
+      "word": "empty",
+      "start": 112.5,
+      "end": 112.74
+    },
+    {
+      "word": "unnecessary",
+      "start": 112.92,
+      "end": 113.54
+    },
+    {
+      "word": "flights",
+      "start": 113.64,
+      "end": 113.96
+    },
+    {
+      "word": "just",
+      "start": 114.2,
+      "end": 114.38
+    },
+    {
+      "word": "to",
+      "start": 114.42,
+      "end": 114.48
+    },
+    {
+      "word": "hold",
+      "start": 114.54,
+      "end": 114.72
+    },
+    {
+      "word": "on",
+      "start": 114.82,
+      "end": 114.88
+    },
+    {
+      "word": "to",
+      "start": 114.92,
+      "end": 115.0
+    },
+    {
+      "word": "its",
+      "start": 115.08,
+      "end": 115.16
+    },
+    {
+      "word": "takeoff",
+      "start": 115.22,
+      "end": 115.62
+    },
+    {
+      "word": "and",
+      "start": 115.68,
+      "end": 115.74
+    },
+    {
+      "word": "landing",
+      "start": 115.78,
+      "end": 116.08
+    },
+    {
+      "word": "rights",
+      "start": 116.14,
+      "end": 116.36
+    },
+    {
+      "word": "Its",
+      "start": 116.84,
+      "end": 116.94
+    },
+    {
+      "word": "sister",
+      "start": 117.0,
+      "end": 117.3
+    },
+    {
+      "word": "airline",
+      "start": 117.38,
+      "end": 117.72
+    },
+    {
+      "word": "Brussels",
+      "start": 117.9,
+      "end": 118.28
+    },
+    {
+      "word": "Airlines",
+      "start": 118.34,
+      "end": 118.72
+    },
+    {
+      "word": "expected",
+      "start": 118.9,
+      "end": 119.32
+    },
+    {
+      "word": "another",
+      "start": 119.4,
+      "end": 119.68
+    },
+    {
+      "word": "three",
+      "start": 119.8,
+      "end": 120.02
+    },
+    {
+      "word": "thousand",
+      "start": 120.08,
+      "end": 120.48
+    },
+    {
+      "word": "Climate",
+      "start": 120.72,
+      "end": 121.06
+    },
+    {
+      "word": "activists",
+      "start": 121.14,
+      "end": 121.58
+    },
+    {
+      "word": "were",
+      "start": 121.62,
+      "end": 121.74
+    },
+    {
+      "word": "furious",
+      "start": 121.86,
+      "end": 122.3
+    },
+    {
+      "word": "Tonnes",
+      "start": 122.58,
+      "end": 122.86
+    },
+    {
+      "word": "and",
+      "start": 122.94,
+      "end": 123.02
+    },
+    {
+      "word": "tonnes",
+      "start": 123.08,
+      "end": 123.34
+    },
+    {
+      "word": "of",
+      "start": 123.4,
+      "end": 123.44
+    },
+    {
+      "word": "carbon",
+      "start": 123.52,
+      "end": 123.84
+    },
+    {
+      "word": "burned",
+      "start": 124.04,
+      "end": 124.28
+    },
+    {
+      "word": "to",
+      "start": 124.32,
+      "end": 124.36
+    },
+    {
+      "word": "move",
+      "start": 124.4,
+      "end": 124.56
+    },
+    {
+      "word": "nothing",
+      "start": 124.7,
+      "end": 125.0
+    },
+    {
+      "word": "from",
+      "start": 125.06,
+      "end": 125.18
+    },
+    {
+      "word": "one",
+      "start": 125.3,
+      "end": 125.42
+    },
+    {
+      "word": "city",
+      "start": 125.48,
+      "end": 125.7
+    },
+    {
+      "word": "to",
+      "start": 125.76,
+      "end": 125.84
+    },
+    {
+      "word": "another",
+      "start": 125.92,
+      "end": 126.2
+    },
+    {
+      "word": "And",
+      "start": 126.52,
+      "end": 126.6
+    },
+    {
+      "word": "here's",
+      "start": 126.64,
+      "end": 126.84
+    },
+    {
+      "word": "the",
+      "start": 126.88,
+      "end": 126.96
+    },
+    {
+      "word": "strangest",
+      "start": 127.02,
+      "end": 127.46
+    },
+    {
+      "word": "part",
+      "start": 127.52,
+      "end": 127.72
+    },
+    {
+      "word": "Nobody",
+      "start": 128.0,
+      "end": 128.3
+    },
+    {
+      "word": "broke",
+      "start": 128.36,
+      "end": 128.58
+    },
+    {
+      "word": "a",
+      "start": 128.64,
+      "end": 128.66
+    },
+    {
+      "word": "rule",
+      "start": 128.72,
+      "end": 128.94
+    },
+    {
+      "word": "The",
+      "start": 129.16,
+      "end": 129.24
+    },
+    {
+      "word": "rule",
+      "start": 129.3,
+      "end": 129.48
+    },
+    {
+      "word": "is",
+      "start": 129.56,
+      "end": 129.62
+    },
+    {
+      "word": "the",
+      "start": 129.66,
+      "end": 129.74
+    },
+    {
+      "word": "reason",
+      "start": 129.78,
+      "end": 130.06
+    },
+    {
+      "word": "Because",
+      "start": 130.52,
+      "end": 130.76
+    },
+    {
+      "word": "to",
+      "start": 130.8,
+      "end": 130.88
+    },
+    {
+      "word": "an",
+      "start": 130.96,
+      "end": 131.0
+    },
+    {
+      "word": "airline",
+      "start": 131.12,
+      "end": 131.5
+    },
+    {
+      "word": "an",
+      "start": 131.7,
+      "end": 131.74
+    },
+    {
+      "word": "empty",
+      "start": 131.88,
+      "end": 132.1
+    },
+    {
+      "word": "seat",
+      "start": 132.18,
+      "end": 132.38
+    },
+    {
+      "word": "is",
+      "start": 132.5,
+      "end": 132.56
+    },
+    {
+      "word": "a",
+      "start": 132.62,
+      "end": 132.64
+    },
+    {
+      "word": "small",
+      "start": 132.7,
+      "end": 132.98
+    },
+    {
+      "word": "loss",
+      "start": 133.04,
+      "end": 133.32
+    },
+    {
+      "word": "But",
+      "start": 133.56,
+      "end": 133.66
+    },
+    {
+      "word": "an",
+      "start": 133.74,
+      "end": 133.78
+    },
+    {
+      "word": "empty",
+      "start": 133.92,
+      "end": 134.12
+    },
+    {
+      "word": "slot",
+      "start": 134.2,
+      "end": 134.5
+    },
+    {
+      "word": "is",
+      "start": 134.62,
+      "end": 134.7
+    },
+    {
+      "word": "a",
+      "start": 134.76,
+      "end": 134.78
+    },
+    {
+      "word": "gift",
+      "start": 134.86,
+      "end": 135.08
+    },
+    {
+      "word": "to",
+      "start": 135.12,
+      "end": 135.16
+    },
+    {
+      "word": "the",
+      "start": 135.22,
+      "end": 135.28
+    },
+    {
+      "word": "competition",
+      "start": 135.32,
+      "end": 135.88
+    },
+    {
+      "word": "And",
+      "start": 136.1,
+      "end": 136.16
+    },
+    {
+      "word": "they",
+      "start": 136.2,
+      "end": 136.3
+    },
+    {
+      "word": "never",
+      "start": 136.4,
+      "end": 136.6
+    },
+    {
+      "word": "give",
+      "start": 136.66,
+      "end": 136.78
+    },
+    {
+      "word": "it",
+      "start": 136.82,
+      "end": 136.88
+    },
+    {
+      "word": "back",
+      "start": 136.92,
+      "end": 137.14
+    }
+  ]
+}

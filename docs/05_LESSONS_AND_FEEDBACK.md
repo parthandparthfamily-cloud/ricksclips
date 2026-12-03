@@ -43,6 +43,18 @@ Every mistake that has already happened once, so it never happens twice.
 - Freesound's CDN can return 403 from cloud machines and Mixkit rate-limits (429). Keep a local SFX/music folder.
 - Keep API keys out of git (`.env`, env var). Rotate a key if it was ever pasted somewhere public.
 
+## Framing and build lessons (ghost-flights)
+- A portrait frame is only about 1 m wide at 2 m (fov 50). Two seated people side by side never fit head-on.
+  Shoot from a 20-25 degree diagonal so they overlap in depth, or pan between two singles.
+- Cockpits: remove the inner windshield posts and the wipers. Seen from outside the glass, they split the frame and cross faces.
+- A character lying across seats: shoot straight down with the camera rolled 90 degrees, so the body runs top to bottom.
+- Roof overhangs hide rooftop signs from low cameras. Check that the sight line clears the eave.
+- signBoard text size follows the board's aspect ratio, so a 40 x 4 m board gets tiny letters. Use two lines or a squarer board.
+- rbox() has no material groups, so a material array on it shows only one material. Put the texture on a separate plane or use box().
+- A lectern or book whose reading side faces away from the camera shows only a blank slab. Turn readable props toward the lens.
+- Cloud sessions can't reach Pixabay, Mixkit or Freesound. Real CC0 or free sounds come from package registries instead:
+  `arcade` (Kenney SFX + Anttis music), `ion-sound` (foley) and `pygame` (whoosh/punch/boom). Log them in docs/MUSIC_LOG.md.
+
 ## The "huge drop in quality" checklist (root causes seen once, never repeat)
 - **Choppy motion.** Gesture blends quantised to 0.1 steps (`q(..., 1)`) make arms jump in 10 visible steps. Never quantise motion
   coarser than 0.02. Render a low-res moving proxy of the whole video and pass qa_motion before shipping.

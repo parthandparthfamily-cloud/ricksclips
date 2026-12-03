@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:"Lilita One";src:url(fonts/LilitaOne.ttf)}body{margin:0}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+import * as T from './toon.js'; import { CAST } from './cast.js';
+await document.fonts.load('40px "Lilita One"');
+const keys = Object.keys(CAST), cols = 9, cw = 300, ch = 520, c = document.getElementById('c');
+c.width = cols * cw; c.height = Math.ceil(keys.length / cols) * ch + 90; const g = c.getContext('2d');
+g.fillStyle = '#eec25a'; g.fillRect(0, 0, c.width, c.height);
+g.fillStyle = '#2b1f1c'; g.font = '54px "Lilita One"'; g.textAlign = 'left'; g.fillText('GHOST FLIGHTS — new cast', 30, 64);
+const poses = { felix: { expr: 'grin', R: 'thumb' }, otto: { expr: 'smugsmile', R: 'point' }, lena: { expr: 'smile', R: 'holdUp', propR: 'phone' }, marco: { expr: 'bored', L: 'hip' }, ines: { expr: 'laugh', R: 'hold', propR: 'cards' },
+  bodo: { expr: 'neutral', R: 'up', propR: 'wand' }, rosa: { expr: 'wink', R: 'hold', propR: 'stamp' }, vince: { expr: 'smirk', L: 'hip' }, klaus: { expr: 'stern', R: 'hold', propR: 'clipboard' }, boss: { expr: 'nervous' }, bea: { expr: 'grin', R: 'wave' },
+  rep1: { expr: 'shock', R: 'holdUp', propR: 'camera' }, rep2: { expr: 'think', R: 'hold', propR: 'notebook' }, rep3: { expr: 'grin', R: 'holdUp', propR: 'camera' }, act1: { expr: 'angry', R: 'up' }, act2: { expr: 'angry', L: 'up' }, act3: { expr: 'stern', R: 'point' },
+  auct: { expr: 'grin', R: 'up', propR: 'gavel' }, bid1: { expr: 'smirk', R: 'up', propR: 'paddle' }, bid2: { expr: 'shock', R: 'up', propR: 'paddle' }, bid3: { expr: 'stern' }, guard: { expr: 'stern', R: 'hold', propR: 'key' }, mom: { expr: 'nervous' }, baby: { expr: 'laugh' },
+  arm1: { expr: 'angry', R: 'point' }, arm2: { expr: 'angry', L: 'hip' }, sleepy: { expr: 'sleepy' }, striker1: { expr: 'angry', R: 'up' }, striker2: { expr: 'stern' }, clerk: { expr: 'smile' }, pax1: { expr: 'neutral', R: 'hang', propR: 'suitcase' }, pax2: { expr: 'nervous' }, pax3: { expr: 'bored' }, ops1: { expr: 'grin', R: 'hold', propR: 'rake' }, ops2: { expr: 'neutral' } };
+keys.forEach((k, i) => { const x = (i % cols) * cw + cw / 2, y = 90 + Math.floor(i / cols) * ch + 440; g.save(); g.translate(x, y); g.scale(0.62, 0.62); T.rick(g, CAST[k], poses[k] || {}); g.restore();
+  g.fillStyle = '#2b1f1c'; g.font = '22px "Lilita One"'; g.textAlign = 'center'; g.fillText(CAST[k].name, x, y + 50); });
+window.ready = true;
+</script></body></html>

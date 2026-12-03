@@ -1,0 +1,11 @@
+# renders, stills, debug frames and big media stay out of git
+work/*
+!work/words.json
+!work/script_words.json
+!work/captions.ass
+!work/sheet.mjs
+Raw/audio/
+Rendered/
+# identical copies of engine/web/lib/three.module.js and tools/fonts/LilitaOne.ttf (see README.md)
+web/lib/
+web/fonts/

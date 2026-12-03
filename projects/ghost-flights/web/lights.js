@@ -1,0 +1,14 @@
+// Light/grade presets per set. Bright, saturated, >=4 hue families across the film (teal/orange dawn, blue sky, red-gold hall, cool ops).
+export const LIGHTS = {
+  apron:   { az: 120, el: 22, sky: '#dfe8ff', ground: '#9aa6c0', hemi: 1.7, sun: '#ffd2a8', sunI: 1.9, fog: '#c9d6ee', fogNear: 60, fogFar: 520, skyTop: '#3d63b0', skyHor: '#f6c2a0', sunDisc: '#ffcf9a', sunSize: 0.012, sat: 1.12, vig: 0.16, shadowExt: 30 },
+  apronN:  { az: 120, el: 22, sky: '#dfe8ff', ground: '#9aa6c0', hemi: 1.7, sun: '#ffd2a8', sunI: 1.9, fog: '#c9d6ee', fogNear: 60, fogFar: 520, skyTop: '#3d63b0', skyHor: '#f6c2a0', sunDisc: '#ffcf9a', sunSize: 0.012, sat: 1.12, vig: 0.16, shadowExt: 12 },
+  lhr:     { az: 140, el: 30, sky: '#e4e8f0', ground: '#8a8f9c', hemi: 1.75, sun: '#e8ecf4', sunI: 1.3, fog: '#c4cad6', fogNear: 50, fogFar: 420, skyTop: '#6a7fa8', skyHor: '#d6dbe6', sat: 1.08, vig: 0.18, shadowExt: 30, gain: '#f4f6ff' },
+  apronGold: { az: 100, el: 18, sky: '#ffe8c8', ground: '#a09080', hemi: 1.7, sun: '#ffc070', sunI: 2.1, fog: '#f2d2b0', fogNear: 80, fogFar: 600, skyTop: '#4a5fb0', skyHor: '#ffb070', sunDisc: '#ffd08a', sunSize: 0.015, sat: 1.15, vig: 0.16, shadowExt: 40 },
+  cabin:   { az: 30, el: 35, sky: '#fff6e8', ground: '#8a7a6a', hemi: 1.55, sun: '#fff1dc', sunI: 1.6, fog: '#e8e2d8', fogNear: 30, fogFar: 200, skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.1, vig: 0.18, shadowExt: 18, skyOn: false },
+  sky:     { az: 60, el: 40, sky: '#e8f2ff', ground: '#b9c8e0', hemi: 1.6, sun: '#fff4e0', sunI: 1.8, fog: '#cfe2fa', fogNear: 200, fogFar: 1600, skyTop: '#2f6fd6', skyHor: '#cfe6ff', sunDisc: '#fff6d0', sunSize: 0.01, sat: 1.12, vig: 0.14, shadowExt: 40, inkFar: 900 },
+  cockpitG:{ az: 120, el: 22, sky: '#e6ecf8', ground: '#8a8f9c', hemi: 1.7, sun: '#ffd2a8', sunI: 1.5, fog: '#c9d6ee', fogNear: 40, fogFar: 420, skyTop: '#3d63b0', skyHor: '#f6c2a0', sunDisc: '#ffcf9a', sunSize: 0.012, sat: 1.1, vig: 0.2, shadowExt: 6 },
+  cockpitA:{ az: 60, el: 40, sky: '#eef4ff', ground: '#9aa2b0', hemi: 1.7, sun: '#fff4e0', sunI: 1.6, fog: '#cfe2fa', fogNear: 150, fogFar: 1400, skyTop: '#2f6fd6', skyHor: '#cfe6ff', sunDisc: '#fff6d0', sunSize: 0.01, sat: 1.1, vig: 0.2, shadowExt: 6, inkFar: 900 },
+  ops:     { az: 40, el: 55, sky: '#eaf2ff', ground: '#5a6a8a', hemi: 1.6, sun: '#f4f8ff', sunI: 1.4, fog: '#cfd8e6', fogNear: 30, fogFar: 120, skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.12, vig: 0.2, shadowExt: 14, skyOn: false },
+  hall:    { az: 35, el: 50, sky: '#fff2dc', ground: '#a0785a', hemi: 1.55, sun: '#ffe2b0', sunI: 1.7, fog: '#f0e0c4', fogNear: 40, fogFar: 160, skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.14, vig: 0.2, shadowExt: 16, skyOn: false },
+  terminal:{ az: 60, el: 50, sky: '#fffaf0', ground: '#9a9080', hemi: 1.6, sun: '#fff6e6', sunI: 1.5, fog: '#eef0f4', fogNear: 40, fogFar: 220, skyTop: '#3f80d4', skyHor: '#c3daf2', sat: 1.1, vig: 0.18, shadowExt: 18, skyOn: false },
+};
