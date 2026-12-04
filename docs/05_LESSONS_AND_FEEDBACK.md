@@ -25,6 +25,7 @@ Every mistake that has already happened once, so it never happens twice.
 - Never frame body parts alone (a tilt-up starting on boots). A reveal starts on a named story object, and a face/context is always in frame.
 - Sign text can overflow its board: auto-fit sign text.
 - A camera that is fitted to "include everyone" can fly backwards through a wall. Clamp every camera key inside the set's walls and ceiling.
+- Confetti fired from in front of the cast towards the camera hangs over faces and the end banner. Fire it from behind the cast.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).
@@ -41,6 +42,8 @@ Every mistake that has already happened once, so it never happens twice.
 - 192 kbps output needs a paid tier; use mp3_44100_128.
 - Render on your own PC. Cloud renders are slow and expensive; use the cloud for checking stills only.
 - Freesound's CDN can return 403 from cloud machines and Mixkit rate-limits (429). Keep a local SFX/music folder.
+- A cloud session's network policy can block mixkit, pixabay and freesound outright (proxy 403). A cloud-only render is then voice only:
+  ship a timed SFX/music cue sheet with it, and allow those hosts in the environment's network settings if cloud renders should have sound.
 - Keep API keys out of git (`.env`, env var). Rotate a key if it was ever pasted somewhere public.
 
 ## The "huge drop in quality" checklist (root causes seen once, never repeat)

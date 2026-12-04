@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:L;src:url(fonts/LilitaOne.ttf)}html,body{margin:0;background:#f1c45c}</style></head>
+<body><canvas id="c" width="2400" height="1300"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const g = document.getElementById('c').getContext('2d');
+g.fillStyle = '#f1c45c'; g.fillRect(0, 0, 2400, 1300);
+const who = Object.keys(T.ROSTER);
+const ex = [['grin','beam','shock'],['smile','think','laugh'],['smirk','shock','laugh'],['wink','grin','beam'],['sly','shock','grin']];
+const arms = [[{L:'hang',R:'up',propR:'notebook'},{L:'hold',R:'hang',propL:'notebook'},{L:'up',R:'up'}],[{L:'hold',R:'hang',propL:'pencil'},{L:'chin',R:'hang'},{L:'up',R:'wave'}],[{L:'hip',R:'hold',propR:'phone'},{L:'hang',R:'point'},{L:'up',R:'up'}],[{L:'hang',R:'hold',propR:'stylus'},{L:'hip',R:'point'},{L:'wave',R:'up'}],[{L:'thumb',R:'hang'},{L:'hang',R:'point'},{L:'up',R:'up'}]];
+who.forEach((k, i) => {
+  for (let j = 0; j < 3; j++) {
+    g.save(); g.translate(170 + i * 470 + (j - 1) * 150, 1180 - (j ? 0 : 0)); const s = j === 0 ? 1.15 : 0.62; g.translate(j === 0 ? 0 : (j === 1 ? -30 : 30), 0);
+    if (j) g.translate(0, -560 + j * 0); g.scale(s, s);
+    T.rick(g, T.ROSTER[k], { expr: ex[i][j], ...arms[i][j] }); g.restore();
+  }
+  g.font = '60px L'; g.fillStyle = '#2e211d'; g.textAlign = 'center'; g.fillText(k.toUpperCase(), 170 + i * 470, 1260);
+});
+window.ready = true;
+</script></body></html>
