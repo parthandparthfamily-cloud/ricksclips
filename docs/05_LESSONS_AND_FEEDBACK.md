@@ -25,6 +25,13 @@ Every mistake that has already happened once, so it never happens twice.
 - Never frame body parts alone (a tilt-up starting on boots). A reveal starts on a named story object, and a face/context is always in frame.
 - Sign text can overflow its board: auto-fit sign text.
 - A camera that is fitted to "include everyone" can fly backwards through a wall. Clamp every camera key inside the set's walls and ceiling.
+- (kdrama-match) Two people "on opposite sides of a wall" can't be read from a side view over a 3 m wall: the wall hides one of them.
+  Stage it in 2–3 shots, or cut the wall away (an x-ray cutaway diagram) so both faces are in frame.
+- (kdrama-match) At 9:16 a sign, TV or globe wider than ~2.4 m is cropped in the medium shots. Size boards for portrait first.
+- (kdrama-match) A phone held in front of the face covers it in close-ups. Hold props off to the side, and use a separate macro
+  shot (a dissolve) for the screen.
+- (kdrama-match) Props placed in world coordinates inside a translated set group land in the wrong place. Set objects use set-local coordinates.
+- (kdrama-match) A whip pan that sweeps across a character's face smears it. Aim whips between characters or over the set.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).

@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Lilita One';src:url(fonts/LilitaOne.ttf)}html,body{margin:0;background:#f1c75e}</style></head>
+<body><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import * as T from './toon.js';
+await document.fonts.load("40px 'Lilita One'");
+const c = document.getElementById('c'), g = c.getContext('2d');
+g.fillStyle = '#f3cf6e'; g.fillRect(0, 0, 2400, 1500);
+const list = [
+ ['haley', 'Haley (you) night', {expr:'beam', R:'hold', propR:'smartphone'}],
+ ['haleyMask', 'Haley + sleep mask', {expr:'shock', L:'up', R:'up'}],
+ ['haleyDay', 'Haley day look', {expr:'smile', R:'wave'}],
+ ['junho', 'Jun-ho (sweet, ghosts)', {expr:'smile', R:'holdUp', propR:'smartphone'}],
+ ['oppa', 'K-drama hero (TV)', {expr:'smirk', L:'hip'}],
+ ['tvGirl', 'K-drama heroine (TV)', {expr:'nervous'}],
+ ['taeyang', 'Tae-yang (real match)', {expr:'grin', R:'hold', propR:'flowers'}],
+ ['dani', 'Dani (roommate)', {expr:'laugh', L:'hold', propL:'popcorn'}],
+ ['madamSeo', 'Madam Seo (matchmaker)', {expr:'smugsmile', R:'holdUp', propR:'key'}],
+ ['minjae', 'Min-jae (matchmaker)', {expr:'grin', L:'hold', propL:'laptop'}],
+ ['guyUmb', 'Seoul: umbrella guy', {expr:'smile', R:'staff', propR:'umbrella'}],
+ ['guyFlow', 'Seoul: flowers guy', {expr:'beam', R:'hold', propR:'flowers'}],
+ ['guyBags', 'Seoul: carries bags', {expr:'smile', L:'hang', propL:'bags'}],
+ ['guyBow', 'Seoul: salaryman', {expr:'wink', R:'thumb'}],
+ ['ajumma', 'Seoul: street-food ajumma', {expr:'laugh', R:'wave'}],
+ ['rider', 'Seoul: delivery rider', {expr:'stern', L:'hip'}],
+ ['girlA', 'Seoul: passer-by', {expr:'smile', R:'hold', propR:'smartphone'}],
+];
+list.forEach(([k, name, o], i) => {
+  const col = i % 9, row = Math.floor(i / 9), x = 140 + col * 262, y = 680 + row * 740;
+  g.save(); g.translate(x, y); g.scale(0.82, 0.82); T.rick(g, T.KD[k], o); g.restore();
+  g.font = "26px 'Lilita One'"; g.fillStyle = '#2e211d'; g.textAlign = 'center'; g.fillText(name, x, y + 50);
+});
+g.font = "48px 'Lilita One'"; g.textAlign='left'; g.fillText('KDRAMA-MATCH — new cast (locked rick.js style)', 40, 60);
+window.ready = true;
+</script></body></html>
