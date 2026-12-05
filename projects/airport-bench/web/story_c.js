@@ -225,8 +225,8 @@ export const SCC = [
   // 48 "day in 2022": inside: the board clock flips to NOV 2022, rain streaks the glass behind him
   { id: 'y2022', a: 2148, b: 2183, dis: 6, T: [0, 30], L: 'rain', box: HALLBOX, kicks: [[2153, 0.5]],
     cam: [{ f: 2148, pos: [0.9, 2.0, -5.0], look: [0.0, 1.6, -10.4], fov: 50, roll: 2 },
-      { f: 2158, pos: [0.4, 2.8, -3.6], look: [-1.0, 4.6, -12.6], fov: 56, roll: -2, e: 'eo' },
-      { f: 2183, pos: [0.3, 2.9, -3.3], look: [-1.05, 4.7, -12.6], fov: 56, roll: 1, e: 'lin' }],
+      { f: 2158, pos: [0.4, 2.8, -3.6], look: [-1.0, 4.1, -12.6], fov: 62, roll: -2, e: 'eo' },
+      { f: 2183, pos: [0.3, 2.9, -3.3], look: [-1.05, 4.2, -12.6], fov: 62, roll: 1, e: 'lin' }],
     run: (f, cam) => { const fx = [];
       const hero = onBench('hero3', f, { expr: at(f, [[2148, 'sleepy'], [2160, 'smile'], [2172, 'sleepy']]), R: 'staff', L: 'hang', look: 0.3 });
       const h = handW(hero, 'R', cam); fx.push({ k: 'cane', p: h, r: [0, faceCam(h, cam), 0.1], s: 1.15 });
