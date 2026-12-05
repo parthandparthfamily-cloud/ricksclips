@@ -34,6 +34,10 @@ Every mistake that has already happened once, so it never happens twice.
   Keep the shutter inside (f, f + 0.5) so switches on whole frames never mix.
 - Depth of field must follow the subject: a jet near the lens that was out of focus looked see-through.
 - Street traffic in a shared world drives straight through a scene staged on the road. Give each shot a switch to clear it.
+- A 9:16 frame is narrow: 1 m off the lens line at 3 m is already outside it. One shot had its hero and its reactor walking just
+  off-frame for the whole beat, and a stretch of runway hidden behind apron buildings from an eye-level lens. Project every actor and
+  key prop into the frame for every shot, and look at full-res stills too: a small proxy sheet also hid an armrest crossing a face.
+- Steam or smoke rising from a prop held at chest height goes straight over the face. Hold it low at the side.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).

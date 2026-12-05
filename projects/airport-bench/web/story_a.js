@@ -22,7 +22,12 @@ export const SA = [
     run: (f, cam) => { const fx = [];
       for (let k = 0; k < 7; k++) { const fs = 19 + k * 2; if (f >= fs && f < fs + 24) for (const dz of [-2.2, 2.2]) fx.push({ k: 'puff', p: [jx0(fs) + 0.5, 0.45, RW + dz], s: 1.0 + k * 0.12, t: (f - fs) / 24, c: '#f4f2ee', rise: 0.5, seed: k }); }
       if (f >= 19 && f < 27) for (let k = 0; k < 4; k++) fx.push({ k: 'spark', p: [jx0(19) + 0.5 + k * 0.6, 0.3, RW + (k % 2 ? 2.2 : -2.2)], s: 0.7, t: (f - 19) / 8, c: '#ffd27a' });
-      return { world: { jets: [{ x: jx0(f), y: jy0(f), z: RW, yaw: 0, pitch: jp0(f), roll: f < 19 ? 0.025 * Math.sin(f * 0.25) : 0 }, taxiJet(f + 60)], birdsZ: -30 }, fx, focus: 25 }; } },
+      // the ground marshal (who waves the last jet off at the very end) waves "your" plane in on the shoulder, then cheers the touchdown
+      const marshal = A('marshal', -27.34, 0, -139.08, { expr: at(f, [[0, 'grin'], [19, 'shock'], [25, 'laugh']]), L: arm(f, [[0, 'up'], [5, 'wave'], [10, 'up'], [15, 'wave'], [21, 'up']], 3),
+        R: arm(f, [[0, 'wave'], [5, 'up'], [10, 'wave'], [15, 'up'], [21, 'up']], 3), squash: f >= 20 && f < 26 ? 0.07 * Math.sin((f - 20) / 6 * PI) : 0, look: -0.6 }, { f, seed: 7 });
+      const md = Math.hypot(cam.pos[0] + 27.34, cam.pos[1] - 1.2, cam.pos[2] + 139.08);
+      return { world: { jets: [{ x: jx0(f), y: jy0(f), z: RW, yaw: 0, pitch: jp0(f), roll: f < 19 ? 0.025 * Math.sin(f * 0.25) : 0 }, taxiJet(f + 60)], birdsZ: -30 }, actors: [marshal], fx,
+        focus: lerp(md, 25, ss((f - 4) / 14)) }; } },
 
   // 1 "and you're not allowed to leave": push through the glass; he strides to SORTIE, the chief steps in, doors slam on "leave"
   { id: 'doors', a: 44, b: 88, dis: 8, T: [0, 0], L: 'day', kicks: [[74, 1.1]], box: HALLBOX, boxFrom: 54,

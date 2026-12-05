@@ -37,7 +37,7 @@ flip to "SOMEWHERE ELSE" at the end.
 | 18 | 784–822 | Then it becomes a **routine** | Morning: wall clock hands spin; hero stretches with a coffee | Pull-back from the clock (macro) to the hero | A B C E F G |
 | 19 | 823–888 | You **pick** a **red bench** in **Terminal 1** | Hero walks along blue benches, picks the red one; it bounces with 3D sparkles; big yellow "TERMINAL 1" sign | Lateral track then push-in | A B C D E F G |
 | 20 | 889–933 | You **wash** in the **restroom** | Restroom: tap runs, hero splashes his face (3D droplets), soap bubbles | Slide past the stall doors | A B C E F G |
-| 21 | 934–967 | before the **morning flights land** | Through the restroom window: sunrise, a jet lands with landing lights | Push toward the window and follow the jet | A E F G |
+| 21 | 934–967 | before the **morning flights land** | Dawn in the hall: coffee in hand, he watches a jet come down through the glass wall; on "land" he points and beams while the night cleaner jumps at the roar | Whip in, slow push toward the window | A B D E F G |
 | 22 | 968–1020 | The **pharmacist saves** you **newspapers** | PHARMACIE (green cross spins): pharmacist slides a stack of newspapers across the counter; hero hugs them | Whip in, push-in over the counter (shelves pass) | A B D E F G |
 | 23 | 1021–1083 | and the **guy** at the **food counter knows** your **order** | CAFÉ: cook slides a tray (coffee + croissant) before the hero asks; menu board "THE USUAL"; steam rises | Lateral glide past the pastry case, push-in | A B D E F G |
 | 24 | 1084–1128 | You **sit** and **write** in your **diary** | Macro on the diary, pen writing lines; hero on the red bench | Pull-back reveal from the diary to the hero | A B C E F G |

@@ -21,11 +21,11 @@ export const SB = [
   { id: 'nightmare', a: 739, b: 783, dis: 6, T: [0, 30], box: HALLBOX, kicks: [[757, 0.5], [766, 1.0]],
     L: (f) => { const fl = f >= 765 && f < 778 && Math.floor(f / 2) % 2 ? 0.55 : 0; return { ...LT.night, hemi: LT.night.hemi * (1 - fl * 0.5), fillI: LT.night.fillI * (1 + fl) }; },
     cam: fitK([{ f: 739, az: 102, el: 30, fov: 52, k: 1.2, roll: 3 }, { f: 751, az: 96, el: 18, fov: 48, k: 1.04, roll: -2, e: 'eo' }, { f: 766, az: 92, el: 12, fov: 46, k: 1.0, roll: 2, e: 'eo' }, { f: 783, az: 88, el: 10, fov: 44, k: 0.98, roll: -1, e: 'lin' }],
-      (f) => ({ a: [[-12.45, 0.5, 1.3, 0.45, 1.0]], b: [[-12.4, 0.2, 1.6, 0.22, 0.45]], w: ss((f - 763) / 8) })),
+      (f) => ({ a: [[-12.45, 0.5, 1.3, 0.75, 1.0]], b: [[-12.18, 0.2, 1.6, 0.5, 0.45]], w: ss((f - 763) / 8) })),
     run: (f, cam) => { const fx = [];
       const up = f >= 766, jolt = up ? back(clamp((f - 766) / 6), 2) : 0;
-      const hero = up ? A('hero0', -12.4, 0.5, 0.22, { expr: at(f, [[766, 'shock'], [775, 'nervous']]), L: 'up', R: f < 774 ? 'up' : 'hip', squash: f < 772 ? 0.1 * Math.sin((f - 766) / 6 * PI) : 0 }, { f, seed: 1, sit: true })
-        : A('hero0', -11.75, 0.79, 0.5, { expr: at(f, [[739, 'sleepy'], [749, 'nervous'], [752, 'sleepy'], [757, 'shock'], [760, 'nervous']]), L: 'up', R: 'hang', headTilt: 6 * Math.sin(f * 0.3), blink: f < 757 ? true : undefined }, { f, seed: 1, roll: PI / 2 + 0.06 * Math.sin(f * 0.25), noTilt: true });
+      const hero = up ? A('hero0', -12.18, 0.5, 0.5, { expr: at(f, [[766, 'shock'], [775, 'nervous']]), L: 'up', R: f < 774 ? 'up' : 'hip', squash: f < 772 ? 0.1 * Math.sin((f - 766) / 6 * PI) : 0 }, { f, seed: 1, sit: true })
+        : A('hero0', -11.75, 0.79, 0.8, { expr: at(f, [[739, 'sleepy'], [749, 'nervous'], [752, 'sleepy'], [757, 'shock'], [760, 'nervous']]), L: 'up', R: 'hang', headTilt: 6 * Math.sin(f * 0.3), blink: f < 757 ? true : undefined }, { f, seed: 1, roll: PI / 2 + 0.06 * Math.sin(f * 0.25), noTilt: true });
       // the night cleaner and the roaring floor polisher sweep through the foreground
       const cx = -12.3 + (f - 739) * 0.06, sw = Math.sin(f * 0.22), px = cx + 0.7, pz = 1.45 + 0.2 * sw;   // roars past his legs and away, never over his face
       const cleaner = A('cleaner', cx, 0, 1.55, { expr: at(f, [[739, 'bored'], [758, 'grin']]), walk: f * 0.05, R: 'hold', L: 'hold', look: 0.4 * sw }, { f, seed: 9 });
@@ -92,15 +92,16 @@ export const SB = [
       { f: 945, pos: [20.15, 1.05, 12.9], look: [18.3, 3.2, -60], fov: 48, roll: 1, e: 'eo' },
       { f: 967, pos: [20.0, 1.1, 12.5], look: [18.0, 3.6, -60], fov: 47, roll: -1, e: 'lin' }],
     run: (f, cam) => { const fx = [];
-      const [hx, hz, hph] = walkPath(f, 934, [19.25, 11.5], [18.75, 8.0], 1.5);
-      const hero = A('hero1', hx, 0, hz, { expr: at(f, [[934, 'sleepy'], [946, 'smile'], [955, 'beam']]), walk: hph ?? undefined, R: 'hold', L: arm(f, [[934, 'hang'], [952, 'point']]), look: -0.3 }, { f, seed: 1 });
+      const [hx, hz, hph] = [20.3, 9.55, null];   // stands on the right third with his coffee while the jet comes down in the window
+      const hero = A('hero1', hx, 0, hz, { expr: at(f, [[934, 'sleepy'], [946, 'smile'], [955, 'beam']]), walk: hph ?? undefined, R: 'hang', L: arm(f, [[934, 'hang'], [952, 'point']]), look: -0.3 }, { f, seed: 1 });   // cup held low at his side: the steam never crosses his face
       fx.push({ ...prop('cup', hero, 'R', cam), s: 1.3 });
       for (let k = 0; k < 3; k++) { const t = ((f - 934) / 26 + k / 3) % 1; fx.push({ k: 'puff', p: [handW(hero, 'R', cam)[0], handW(hero, 'R', cam)[1] + 0.12 + t * 0.3, handW(hero, 'R', cam)[2]], s: 0.06, t, c: '#ffffff', rise: 0.2, seed: k }); }
       const jx = (ff) => (ff <= 954 ? -40 + 2.3 * (ff - 934) : -40 + 2.3 * 20 + 2.0 * (ff - 954) - 0.02 * (ff - 954) ** 2);
-      const jy = f <= 954 ? 3.9 + 9 * Math.pow(1 - (f - 934) / 20, 1.5) : 3.9;
-      const jet = { x: jx(f), y: jy, z: RW, yaw: 0, pitch: f <= 954 ? 0.08 : 0.02, gear: true };
-      if (f >= 954) for (let k = 0; k < 4; k++) { const fs = 954 + k * 2; fx.push({ k: 'puff', p: [jx(fs) + 0.5, 0.6, RW + (k % 2 ? 2.2 : -2.2)], s: 1.8, t: (f - fs) / 16, c: '#f4eee6', rise: 0.5, seed: k }); }
-      const cleaner = A('cleaner', 23.6, 0, 3.2, { expr: 'sleepy', walk: f * 0.04, R: 'hold' }, { f, seed: 9 });
+      const jy = f <= 958 ? 3.9 + 27.8 * Math.pow(Math.max(0, 1 - (f - 934) / 24), 1.13) : 3.9;   // descends through the window sky, touches down behind the apron on "land"
+      const jet = { x: jx(f), y: jy, z: RW, yaw: 0, pitch: f <= 958 ? 0.1 : 0.02, gear: true };
+      if (f >= 958) for (let k = 0; k < 4; k++) { const fs = 958 + k * 2; fx.push({ k: 'puff', p: [jx(fs) + 0.5, 0.6, RW + (k % 2 ? 2.2 : -2.2)], s: 1.8, t: (f - fs) / 16, c: '#f4eee6', rise: 0.5, seed: k }); }
+      const [cx, cz, cph] = walkPath(f, 934, [18.95, 6.1], [18.65, 6.0], 0.3);   // the night cleaner mops the queue lane on the left and jumps at the landing roar
+      const cleaner = A('cleaner', cx, 0, cz, { expr: at(f, [[934, 'sleepy'], [956, 'shock'], [962, 'grin']]), walk: cph ?? undefined, R: 'hold', L: 'hold', look: -0.5, squash: f >= 955 && f < 961 ? 0.07 * Math.sin((f - 955) / 6 * PI) : 0 }, { f, seed: 9, flip: true });
       return { world: { jets: [jet], lamps: 1.4, birdsZ: -60, clock: 6.1 }, actors: [hero, cleaner], fx, focus: 3 }; } },
 
   // 22 "The pharmacist saves you newspapers": PHARMACIE sign + spinning cross; she slides a saved stack of papers across the counter
@@ -254,14 +255,13 @@ export const SB = [
   { id: 'famous', a: 1478, b: 1533, dis: 6, T: [-45, 0], L: 'day', box: HALLBOX, kicks: [[1503, 0.4], [1515, 0.7]],
     cam: fitK([{ f: 1478, az: 118, el: 16, fov: 52, k: 1.25, roll: -3 }, { f: 1489, az: 104, el: 8, fov: 48, k: 1.08, roll: 2, e: 'eo' }, { f: 1512, az: 92, el: 9, fov: 48, k: 1.04, roll: -2, e: 'ss' },
       { f: 1520, az: 86, el: 20, fov: 50, k: 1.08, roll: 2, e: 'eo' }, { f: 1533, az: 82, el: 21, fov: 50, k: 1.06, roll: 0, e: 'lin' }],
-      () => [HSIT, box(1.05, -9.45, 1.32), box(-0.95, -9.3), box(0.2, -8.4)]),
+      () => [HSIT, box(-0.95, -9.3), box(0.85, -9.0)]),
     run: (f, cam) => { const fx = [];
       const hero = onBench('hero2', f, { expr: at(f, [[1478, 'smile'], [1495, 'smugsmile'], [1503, 'beam'], [1516, 'laugh'], [1524, 'grin']]), R: arm(f, [[1478, 'hold'], [1512, 'wave'], [1522, 'hold']], 4), L: 'hold', look: Math.sin(f * 0.1) * 0.6 });
       const sig = handW(hero, 'R', cam); fx.push({ k: 'pen', p: [sig[0] + 0.04 * Math.sin(f * 1.3), sig[1] + 0.02, sig[2]], r: [0.3, 0, 0.5 + 0.2 * Math.sin(f * 1.7)], s: 1.4 });
-      const kid = A('kid', 1.05, 0, -9.45, { expr: at(f, [[1478, 'grin'], [1500, 'beam']]), R: 'holdUp', L: f > 1505 ? 'wave' : 'hang', look: -0.6 }, { f, seed: 22 });
-      fx.push({ ...prop('paper', kid, 'R', cam), tex: 'diary', s: 0.8 });
+      // (no kid here: from the side-on angles he covered the hero)
       const granny = A('granny', -0.95, 0, -9.3, { expr: at(f, [[1478, 'smile'], [1494, 'wink'], [1500, 'beam']]), R: 'holdUp', L: 'hang', look: 0.6 }, { f, seed: 4 });
-      const tour = A('tourist', 0.2, 0, -8.4, { expr: 'beam', R: 'holdUp', L: 'wave', look: -0.2 }, { f, seed: 3 });
+      const tour = A('tourist', 0.85, 0, -9.0, { expr: 'beam', R: 'holdUp', L: 'wave', look: -0.2 }, { f, seed: 3 });
       fx.push({ ...prop('pcam', tour, 'R', cam), s: 1.4 }, { ...prop('pcam', granny, 'R', cam), s: 1.3 });
       let flash = 0;
       for (const [ff, a] of [[1484, tour], [1497, granny], [1506, tour], [1522, granny], [1528, tour]]) if (f >= ff && f < ff + 5) { const h = handW(a, 'R', cam); fx.push({ k: 'flash', p: [h[0], h[1] + 0.1, h[2]], s: 1.4, t: (f - ff) / 5 }); flash = Math.max(flash, 1 - (f - ff) / 5); }
@@ -269,7 +269,7 @@ export const SB = [
       for (let k = 0; k < 4; k++) { const t = ((f - 1478) / 22 + k / 4) % 1; fx.push({ k: 'paper', tex: 'letter', p: [-1.75 + Math.sin(k * 2 + t * 4) * 0.4, 1.05 + t * 1.3, BZ + 0.45 + Math.cos(k * 3) * 0.3], r: [t * 4, t * 6 + k, t * 3], s: 0.7, sc: [1.2, 0.7] }); }
       if (f >= 1515 && f < 1530) for (let k = 0; k < 6; k++) fx.push({ k: 'spark', p: [-0.7 + k * 0.28, 0.12, BZ + 0.85], s: 0.28, t: (f - 1515 - k * 0.7) / 11, c: '#ffd23f' });
       const queue = []; for (let k = 0; k < 4; k++) queue.push(A('x' + ((k * 5 + 1) % 22), 2.0 + k * 0.85, 0, -8.6 + k * 0.45, { expr: ['grin', 'smile', 'beam', 'think'][k], R: k % 2 ? 'holdUp' : 'wave', look: -0.7 }, { f, seed: 70 + k }));
-      return { world: { mat: f >= 1515, palm: 0.75, board: { title: 'DÉPARTS · DEPARTURES', clock: '16:45', rows: ROWS0 } }, actors: [hero, kid, granny, tour, ...queue], fx, flash: flash * 0.1, focus: 3.3 }; } },
+      return { world: { mat: f >= 1515, palm: 0.75, board: { title: 'DÉPARTS · DEPARTURES', clock: '16:45', rows: ROWS0 } }, actors: [hero, granny, tour, ...queue], fx, flash: flash * 0.1, focus: 3.3 }; } },
 
   // 33 "of a place where nobody lives": the POPULATION: 1 sign springs up; fast crane up and back until he is a speck in the vast hall
   { id: 'nobody', a: 1534, b: 1576, dis: 5, T: [0, -30], L: 'day', box: HALLBOX, kicks: [[1536, 0.6]],
