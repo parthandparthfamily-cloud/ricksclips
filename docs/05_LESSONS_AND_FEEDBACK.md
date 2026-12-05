@@ -25,6 +25,15 @@ Every mistake that has already happened once, so it never happens twice.
 - Never frame body parts alone (a tilt-up starting on boots). A reveal starts on a named story object, and a face/context is always in frame.
 - Sign text can overflow its board: auto-fit sign text.
 - A camera that is fitted to "include everyone" can fly backwards through a wall. Clamp every camera key inside the set's walls and ceiling.
+- A camera fitted to a subject list jumps when the list changes in one frame (a hidden jump cut). Blend the old and new subject
+  sets over 6–10 frames instead of swapping them.
+- Lying characters are cards that turn toward the camera, so their head swings forward or back in depth and chair backs can hide it.
+  Keep the camera close to side-on for a lying body, put the card in front of the furniture, and check that the face shows.
+- Motion blur with only 2–4 subframes strobes into separate copies on whips. Use up to 16 subframes plus a small smear along the camera move.
+- Motion-blur subframes that straddle a story switch (sitting → standing on a whole frame) double-expose the character as a ghost.
+  Keep the shutter inside (f, f + 0.5) so switches on whole frames never mix.
+- Depth of field must follow the subject: a jet near the lens that was out of focus looked see-through.
+- Street traffic in a shared world drives straight through a scene staged on the road. Give each shot a switch to clear it.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).
@@ -35,11 +44,14 @@ Every mistake that has already happened once, so it never happens twice.
 - Time-stretching the voice (even 1.1x) smears it. Write a shorter script instead.
 - Long comma-chained sentences make the voice monotone. Short standalone lines, questions and real pauses sound natural.
 - Glow must be **visible**: 0.16 opacity is invisible, 0.4 is right.
+- Don't stack two compressors on the voice: it flattened the read and dropped it to -29 LUFS. One ~3:1 pass with makeup gain is enough.
 
 ## Process and usage
 - **ElevenLabs: one take only, and state the credit cost first.** Multiple takes burn thousands of credits.
 - 192 kbps output needs a paid tier; use mp3_44100_128.
 - Render on your own PC. Cloud renders are slow and expensive; use the cloud for checking stills only.
+  When a full cloud render is explicitly requested: 4 render.mjs workers on a 4-core box (interleaved `k-LAST:4`, RESUME=1)
+  manage about 1 frame/s at 1080×1920 with motion blur, so a 78 s video takes roughly 45 min. A 0.25-scale proxy of the whole video takes about 4 min.
 - Freesound's CDN can return 403 from cloud machines and Mixkit rate-limits (429). Keep a local SFX/music folder.
 - Keep API keys out of git (`.env`, env var). Rotate a key if it was ever pasted somewhere public.
 

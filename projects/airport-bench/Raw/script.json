@@ -1,0 +1,1359 @@
+{
+  "words": [
+    {
+      "word": "Imagine",
+      "start": 0.1,
+      "end": 0.44
+    },
+    {
+      "word": "you",
+      "start": 0.48,
+      "end": 0.54
+    },
+    {
+      "word": "land",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "word": "at",
+      "start": 0.86,
+      "end": 0.9
+    },
+    {
+      "word": "an",
+      "start": 0.96,
+      "end": 1.0
+    },
+    {
+      "word": "airport",
+      "start": 1.08,
+      "end": 1.4
+    },
+    {
+      "word": "and",
+      "start": 1.56,
+      "end": 1.64
+    },
+    {
+      "word": "you're",
+      "start": 1.66,
+      "end": 1.8
+    },
+    {
+      "word": "not",
+      "start": 1.84,
+      "end": 1.96
+    },
+    {
+      "word": "allowed",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "word": "to",
+      "start": 2.26,
+      "end": 2.34
+    },
+    {
+      "word": "leave",
+      "start": 2.42,
+      "end": 2.66
+    },
+    {
+      "word": "Not",
+      "start": 2.96,
+      "end": 3.1
+    },
+    {
+      "word": "for",
+      "start": 3.16,
+      "end": 3.28
+    },
+    {
+      "word": "a",
+      "start": 3.34,
+      "end": 3.36
+    },
+    {
+      "word": "day",
+      "start": 3.42,
+      "end": 3.64
+    },
+    {
+      "word": "not",
+      "start": 3.94,
+      "end": 4.1
+    },
+    {
+      "word": "for",
+      "start": 4.14,
+      "end": 4.24
+    },
+    {
+      "word": "a",
+      "start": 4.32,
+      "end": 4.34
+    },
+    {
+      "word": "week",
+      "start": 4.4,
+      "end": 4.6
+    },
+    {
+      "word": "For",
+      "start": 4.82,
+      "end": 4.94
+    },
+    {
+      "word": "eighteen",
+      "start": 5.08,
+      "end": 5.46
+    },
+    {
+      "word": "years",
+      "start": 5.52,
+      "end": 5.82
+    },
+    {
+      "word": "It's",
+      "start": 6.12,
+      "end": 6.24
+    },
+    {
+      "word": "1988",
+      "start": 6.34,
+      "end": 7.2
+    },
+    {
+      "word": "in",
+      "start": 7.4,
+      "end": 7.44
+    },
+    {
+      "word": "Paris",
+      "start": 7.54,
+      "end": 7.88
+    },
+    {
+      "word": "You",
+      "start": 8.12,
+      "end": 8.2
+    },
+    {
+      "word": "walk",
+      "start": 8.28,
+      "end": 8.46
+    },
+    {
+      "word": "up",
+      "start": 8.56,
+      "end": 8.62
+    },
+    {
+      "word": "to",
+      "start": 8.66,
+      "end": 8.72
+    },
+    {
+      "word": "passport",
+      "start": 8.78,
+      "end": 9.18
+    },
+    {
+      "word": "control",
+      "start": 9.24,
+      "end": 9.58
+    },
+    {
+      "word": "and",
+      "start": 9.74,
+      "end": 9.82
+    },
+    {
+      "word": "you",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "word": "have",
+      "start": 9.98,
+      "end": 10.08
+    },
+    {
+      "word": "no",
+      "start": 10.22,
+      "end": 10.34
+    },
+    {
+      "word": "papers",
+      "start": 10.44,
+      "end": 10.82
+    },
+    {
+      "word": "Your",
+      "start": 11.04,
+      "end": 11.18
+    },
+    {
+      "word": "refugee",
+      "start": 11.22,
+      "end": 11.62
+    },
+    {
+      "word": "documents",
+      "start": 11.7,
+      "end": 12.16
+    },
+    {
+      "word": "are",
+      "start": 12.2,
+      "end": 12.28
+    },
+    {
+      "word": "gone",
+      "start": 12.32,
+      "end": 12.6
+    },
+    {
+      "word": "lost",
+      "start": 12.84,
+      "end": 13.1
+    },
+    {
+      "word": "or",
+      "start": 13.18,
+      "end": 13.24
+    },
+    {
+      "word": "stolen",
+      "start": 13.32,
+      "end": 13.68
+    },
+    {
+      "word": "and",
+      "start": 13.82,
+      "end": 13.92
+    },
+    {
+      "word": "nobody",
+      "start": 14.02,
+      "end": 14.34
+    },
+    {
+      "word": "knows",
+      "start": 14.38,
+      "end": 14.6
+    },
+    {
+      "word": "which",
+      "start": 14.68,
+      "end": 14.9
+    },
+    {
+      "word": "France",
+      "start": 15.44,
+      "end": 15.72
+    },
+    {
+      "word": "won't",
+      "start": 15.78,
+      "end": 15.96
+    },
+    {
+      "word": "let",
+      "start": 16.0,
+      "end": 16.12
+    },
+    {
+      "word": "you",
+      "start": 16.16,
+      "end": 16.26
+    },
+    {
+      "word": "in",
+      "start": 16.4,
+      "end": 16.46
+    },
+    {
+      "word": "and",
+      "start": 16.68,
+      "end": 16.78
+    },
+    {
+      "word": "no",
+      "start": 16.88,
+      "end": 16.98
+    },
+    {
+      "word": "other",
+      "start": 17.06,
+      "end": 17.22
+    },
+    {
+      "word": "country",
+      "start": 17.28,
+      "end": 17.54
+    },
+    {
+      "word": "will",
+      "start": 17.58,
+      "end": 17.72
+    },
+    {
+      "word": "take",
+      "start": 17.76,
+      "end": 17.94
+    },
+    {
+      "word": "you",
+      "start": 17.98,
+      "end": 18.08
+    },
+    {
+      "word": "So",
+      "start": 18.38,
+      "end": 18.46
+    },
+    {
+      "word": "the",
+      "start": 18.52,
+      "end": 18.6
+    },
+    {
+      "word": "officers",
+      "start": 18.7,
+      "end": 19.08
+    },
+    {
+      "word": "do",
+      "start": 19.14,
+      "end": 19.22
+    },
+    {
+      "word": "the",
+      "start": 19.28,
+      "end": 19.38
+    },
+    {
+      "word": "only",
+      "start": 19.52,
+      "end": 19.7
+    },
+    {
+      "word": "thing",
+      "start": 19.76,
+      "end": 19.9
+    },
+    {
+      "word": "they",
+      "start": 19.94,
+      "end": 20.06
+    },
+    {
+      "word": "can",
+      "start": 20.12,
+      "end": 20.34
+    },
+    {
+      "word": "nothing",
+      "start": 20.66,
+      "end": 20.98
+    },
+    {
+      "word": "You're",
+      "start": 21.2,
+      "end": 21.34
+    },
+    {
+      "word": "not",
+      "start": 21.38,
+      "end": 21.5
+    },
+    {
+      "word": "arrested",
+      "start": 21.56,
+      "end": 21.96
+    },
+    {
+      "word": "and",
+      "start": 22.14,
+      "end": 22.22
+    },
+    {
+      "word": "you're",
+      "start": 22.24,
+      "end": 22.4
+    },
+    {
+      "word": "not",
+      "start": 22.44,
+      "end": 22.56
+    },
+    {
+      "word": "deported",
+      "start": 22.62,
+      "end": 23.04
+    },
+    {
+      "word": "You're",
+      "start": 23.26,
+      "end": 23.4
+    },
+    {
+      "word": "just",
+      "start": 23.44,
+      "end": 23.6
+    },
+    {
+      "word": "stuck",
+      "start": 23.86,
+      "end": 24.14
+    },
+    {
+      "word": "At",
+      "start": 24.62,
+      "end": 24.66
+    },
+    {
+      "word": "first",
+      "start": 24.74,
+      "end": 25.0
+    },
+    {
+      "word": "it's",
+      "start": 25.2,
+      "end": 25.32
+    },
+    {
+      "word": "a",
+      "start": 25.38,
+      "end": 25.4
+    },
+    {
+      "word": "nightmare",
+      "start": 25.5,
+      "end": 25.9
+    },
+    {
+      "word": "Then",
+      "start": 26.14,
+      "end": 26.26
+    },
+    {
+      "word": "it",
+      "start": 26.32,
+      "end": 26.38
+    },
+    {
+      "word": "becomes",
+      "start": 26.42,
+      "end": 26.7
+    },
+    {
+      "word": "a",
+      "start": 26.76,
+      "end": 26.78
+    },
+    {
+      "word": "routine",
+      "start": 26.84,
+      "end": 27.24
+    },
+    {
+      "word": "You",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "word": "pick",
+      "start": 27.6,
+      "end": 27.74
+    },
+    {
+      "word": "a",
+      "start": 27.8,
+      "end": 27.82
+    },
+    {
+      "word": "red",
+      "start": 27.92,
+      "end": 28.06
+    },
+    {
+      "word": "bench",
+      "start": 28.14,
+      "end": 28.38
+    },
+    {
+      "word": "in",
+      "start": 28.44,
+      "end": 28.48
+    },
+    {
+      "word": "Terminal",
+      "start": 28.56,
+      "end": 28.88
+    },
+    {
+      "word": "1",
+      "start": 29.08,
+      "end": 29.16
+    },
+    {
+      "word": "You",
+      "start": 29.64,
+      "end": 29.72
+    },
+    {
+      "word": "wash",
+      "start": 29.8,
+      "end": 30.02
+    },
+    {
+      "word": "in",
+      "start": 30.08,
+      "end": 30.12
+    },
+    {
+      "word": "the",
+      "start": 30.16,
+      "end": 30.24
+    },
+    {
+      "word": "restroom",
+      "start": 30.3,
+      "end": 30.66
+    },
+    {
+      "word": "before",
+      "start": 30.7,
+      "end": 30.96
+    },
+    {
+      "word": "the",
+      "start": 30.98,
+      "end": 31.06
+    },
+    {
+      "word": "morning",
+      "start": 31.12,
+      "end": 31.38
+    },
+    {
+      "word": "flights",
+      "start": 31.44,
+      "end": 31.72
+    },
+    {
+      "word": "land",
+      "start": 31.8,
+      "end": 32.06
+    },
+    {
+      "word": "The",
+      "start": 32.28,
+      "end": 32.36
+    },
+    {
+      "word": "pharmacist",
+      "start": 32.42,
+      "end": 32.86
+    },
+    {
+      "word": "saves",
+      "start": 32.92,
+      "end": 33.16
+    },
+    {
+      "word": "you",
+      "start": 33.18,
+      "end": 33.26
+    },
+    {
+      "word": "newspapers",
+      "start": 33.34,
+      "end": 33.88
+    },
+    {
+      "word": "and",
+      "start": 34.04,
+      "end": 34.12
+    },
+    {
+      "word": "the",
+      "start": 34.14,
+      "end": 34.2
+    },
+    {
+      "word": "guy",
+      "start": 34.26,
+      "end": 34.38
+    },
+    {
+      "word": "at",
+      "start": 34.44,
+      "end": 34.5
+    },
+    {
+      "word": "the",
+      "start": 34.54,
+      "end": 34.6
+    },
+    {
+      "word": "food",
+      "start": 34.66,
+      "end": 34.84
+    },
+    {
+      "word": "counter",
+      "start": 34.92,
+      "end": 35.18
+    },
+    {
+      "word": "knows",
+      "start": 35.24,
+      "end": 35.44
+    },
+    {
+      "word": "your",
+      "start": 35.48,
+      "end": 35.6
+    },
+    {
+      "word": "order",
+      "start": 35.7,
+      "end": 35.88
+    },
+    {
+      "word": "You",
+      "start": 36.14,
+      "end": 36.24
+    },
+    {
+      "word": "sit",
+      "start": 36.32,
+      "end": 36.48
+    },
+    {
+      "word": "and",
+      "start": 36.6,
+      "end": 36.68
+    },
+    {
+      "word": "write",
+      "start": 36.74,
+      "end": 36.92
+    },
+    {
+      "word": "in",
+      "start": 36.96,
+      "end": 37.0
+    },
+    {
+      "word": "your",
+      "start": 37.04,
+      "end": 37.16
+    },
+    {
+      "word": "diary",
+      "start": 37.2,
+      "end": 37.56
+    },
+    {
+      "word": "while",
+      "start": 37.64,
+      "end": 37.8
+    },
+    {
+      "word": "millions",
+      "start": 37.9,
+      "end": 38.26
+    },
+    {
+      "word": "of",
+      "start": 38.3,
+      "end": 38.34
+    },
+    {
+      "word": "people",
+      "start": 38.4,
+      "end": 38.64
+    },
+    {
+      "word": "rush",
+      "start": 38.74,
+      "end": 38.92
+    },
+    {
+      "word": "past",
+      "start": 39.0,
+      "end": 39.24
+    },
+    {
+      "word": "you",
+      "start": 39.28,
+      "end": 39.36
+    },
+    {
+      "word": "on",
+      "start": 39.44,
+      "end": 39.48
+    },
+    {
+      "word": "their",
+      "start": 39.52,
+      "end": 39.66
+    },
+    {
+      "word": "way",
+      "start": 39.7,
+      "end": 39.8
+    },
+    {
+      "word": "somewhere",
+      "start": 39.9,
+      "end": 40.22
+    },
+    {
+      "word": "else",
+      "start": 40.3,
+      "end": 40.44
+    },
+    {
+      "word": "Everyone",
+      "start": 40.78,
+      "end": 41.14
+    },
+    {
+      "word": "here",
+      "start": 41.2,
+      "end": 41.34
+    },
+    {
+      "word": "is",
+      "start": 41.42,
+      "end": 41.48
+    },
+    {
+      "word": "leaving",
+      "start": 41.54,
+      "end": 41.84
+    },
+    {
+      "word": "You're",
+      "start": 42.32,
+      "end": 42.48
+    },
+    {
+      "word": "the",
+      "start": 42.52,
+      "end": 42.6
+    },
+    {
+      "word": "only",
+      "start": 42.74,
+      "end": 42.92
+    },
+    {
+      "word": "one",
+      "start": 43.04,
+      "end": 43.12
+    },
+    {
+      "word": "who's",
+      "start": 43.16,
+      "end": 43.3
+    },
+    {
+      "word": "arrived",
+      "start": 43.36,
+      "end": 43.72
+    },
+    {
+      "word": "Years",
+      "start": 44.0,
+      "end": 44.24
+    },
+    {
+      "word": "go",
+      "start": 44.3,
+      "end": 44.4
+    },
+    {
+      "word": "by",
+      "start": 44.5,
+      "end": 44.68
+    },
+    {
+      "word": "Journalists",
+      "start": 44.98,
+      "end": 45.52
+    },
+    {
+      "word": "come",
+      "start": 45.58,
+      "end": 45.72
+    },
+    {
+      "word": "to",
+      "start": 45.76,
+      "end": 45.82
+    },
+    {
+      "word": "interview",
+      "start": 45.92,
+      "end": 46.22
+    },
+    {
+      "word": "you",
+      "start": 46.28,
+      "end": 46.38
+    },
+    {
+      "word": "Hollywood",
+      "start": 46.64,
+      "end": 47.06
+    },
+    {
+      "word": "buys",
+      "start": 47.12,
+      "end": 47.34
+    },
+    {
+      "word": "your",
+      "start": 47.38,
+      "end": 47.5
+    },
+    {
+      "word": "story",
+      "start": 47.54,
+      "end": 47.88
+    },
+    {
+      "word": "and",
+      "start": 47.98,
+      "end": 48.06
+    },
+    {
+      "word": "makes",
+      "start": 48.12,
+      "end": 48.3
+    },
+    {
+      "word": "a",
+      "start": 48.36,
+      "end": 48.38
+    },
+    {
+      "word": "movie",
+      "start": 48.44,
+      "end": 48.74
+    },
+    {
+      "word": "about",
+      "start": 48.78,
+      "end": 48.98
+    },
+    {
+      "word": "it",
+      "start": 49.04,
+      "end": 49.08
+    },
+    {
+      "word": "You",
+      "start": 49.28,
+      "end": 49.36
+    },
+    {
+      "word": "become",
+      "start": 49.44,
+      "end": 49.68
+    },
+    {
+      "word": "the",
+      "start": 49.72,
+      "end": 49.78
+    },
+    {
+      "word": "most",
+      "start": 49.82,
+      "end": 49.98
+    },
+    {
+      "word": "famous",
+      "start": 50.1,
+      "end": 50.42
+    },
+    {
+      "word": "resident",
+      "start": 50.5,
+      "end": 50.88
+    },
+    {
+      "word": "of",
+      "start": 50.94,
+      "end": 50.98
+    },
+    {
+      "word": "a",
+      "start": 51.06,
+      "end": 51.08
+    },
+    {
+      "word": "place",
+      "start": 51.12,
+      "end": 51.36
+    },
+    {
+      "word": "where",
+      "start": 51.4,
+      "end": 51.54
+    },
+    {
+      "word": "nobody",
+      "start": 51.64,
+      "end": 51.96
+    },
+    {
+      "word": "lives",
+      "start": 52.02,
+      "end": 52.3
+    },
+    {
+      "word": "Then",
+      "start": 52.58,
+      "end": 52.76
+    },
+    {
+      "word": "after",
+      "start": 53.12,
+      "end": 53.3
+    },
+    {
+      "word": "more",
+      "start": 53.36,
+      "end": 53.5
+    },
+    {
+      "word": "than",
+      "start": 53.54,
+      "end": 53.64
+    },
+    {
+      "word": "a",
+      "start": 53.7,
+      "end": 53.72
+    },
+    {
+      "word": "decade",
+      "start": 53.78,
+      "end": 54.14
+    },
+    {
+      "word": "the",
+      "start": 54.32,
+      "end": 54.4
+    },
+    {
+      "word": "news",
+      "start": 54.46,
+      "end": 54.66
+    },
+    {
+      "word": "finally",
+      "start": 54.76,
+      "end": 55.08
+    },
+    {
+      "word": "comes",
+      "start": 55.16,
+      "end": 55.42
+    },
+    {
+      "word": "France",
+      "start": 55.74,
+      "end": 56.0
+    },
+    {
+      "word": "will",
+      "start": 56.04,
+      "end": 56.2
+    },
+    {
+      "word": "give",
+      "start": 56.22,
+      "end": 56.34
+    },
+    {
+      "word": "you",
+      "start": 56.38,
+      "end": 56.46
+    },
+    {
+      "word": "papers",
+      "start": 56.52,
+      "end": 56.88
+    },
+    {
+      "word": "You're",
+      "start": 57.36,
+      "end": 57.54
+    },
+    {
+      "word": "free",
+      "start": 57.6,
+      "end": 57.82
+    },
+    {
+      "word": "and",
+      "start": 58.04,
+      "end": 58.12
+    },
+    {
+      "word": "you",
+      "start": 58.14,
+      "end": 58.2
+    },
+    {
+      "word": "can",
+      "start": 58.24,
+      "end": 58.34
+    },
+    {
+      "word": "walk",
+      "start": 58.42,
+      "end": 58.6
+    },
+    {
+      "word": "out",
+      "start": 58.7,
+      "end": 58.8
+    },
+    {
+      "word": "the",
+      "start": 58.84,
+      "end": 58.9
+    },
+    {
+      "word": "door",
+      "start": 58.96,
+      "end": 59.16
+    },
+    {
+      "word": "But",
+      "start": 59.36,
+      "end": 59.44
+    },
+    {
+      "word": "the",
+      "start": 59.48,
+      "end": 59.54
+    },
+    {
+      "word": "papers",
+      "start": 59.6,
+      "end": 59.92
+    },
+    {
+      "word": "have",
+      "start": 59.98,
+      "end": 60.08
+    },
+    {
+      "word": "your",
+      "start": 60.12,
+      "end": 60.24
+    },
+    {
+      "word": "old",
+      "start": 60.34,
+      "end": 60.46
+    },
+    {
+      "word": "name",
+      "start": 60.54,
+      "end": 60.7
+    },
+    {
+      "word": "on",
+      "start": 60.8,
+      "end": 60.84
+    },
+    {
+      "word": "them",
+      "start": 60.88,
+      "end": 61.0
+    },
+    {
+      "word": "and",
+      "start": 61.14,
+      "end": 61.22
+    },
+    {
+      "word": "the",
+      "start": 61.26,
+      "end": 61.34
+    },
+    {
+      "word": "old",
+      "start": 61.46,
+      "end": 61.58
+    },
+    {
+      "word": "nationality",
+      "start": 61.66,
+      "end": 62.28
+    },
+    {
+      "word": "So",
+      "start": 62.56,
+      "end": 62.66
+    },
+    {
+      "word": "you",
+      "start": 62.74,
+      "end": 62.82
+    },
+    {
+      "word": "don't",
+      "start": 62.88,
+      "end": 63.04
+    },
+    {
+      "word": "sign",
+      "start": 63.12,
+      "end": 63.4
+    },
+    {
+      "word": "Eventually",
+      "start": 63.7,
+      "end": 64.2
+    },
+    {
+      "word": "you",
+      "start": 64.34,
+      "end": 64.42
+    },
+    {
+      "word": "do",
+      "start": 64.5,
+      "end": 64.6
+    },
+    {
+      "word": "leave",
+      "start": 64.72,
+      "end": 64.92
+    },
+    {
+      "word": "You",
+      "start": 65.12,
+      "end": 65.2
+    },
+    {
+      "word": "get",
+      "start": 65.26,
+      "end": 65.38
+    },
+    {
+      "word": "sick",
+      "start": 65.48,
+      "end": 65.66
+    },
+    {
+      "word": "go",
+      "start": 65.9,
+      "end": 65.98
+    },
+    {
+      "word": "to",
+      "start": 66.04,
+      "end": 66.1
+    },
+    {
+      "word": "hospital",
+      "start": 66.16,
+      "end": 66.56
+    },
+    {
+      "word": "and",
+      "start": 66.72,
+      "end": 66.8
+    },
+    {
+      "word": "then",
+      "start": 66.84,
+      "end": 66.94
+    },
+    {
+      "word": "a",
+      "start": 67.0,
+      "end": 67.02
+    },
+    {
+      "word": "shelter",
+      "start": 67.1,
+      "end": 67.42
+    },
+    {
+      "word": "But",
+      "start": 67.64,
+      "end": 67.74
+    },
+    {
+      "word": "years",
+      "start": 67.8,
+      "end": 68.02
+    },
+    {
+      "word": "later",
+      "start": 68.1,
+      "end": 68.36
+    },
+    {
+      "word": "you",
+      "start": 68.52,
+      "end": 68.6
+    },
+    {
+      "word": "come",
+      "start": 68.66,
+      "end": 68.82
+    },
+    {
+      "word": "back",
+      "start": 68.86,
+      "end": 69.06
+    },
+    {
+      "word": "Same",
+      "start": 69.38,
+      "end": 69.6
+    },
+    {
+      "word": "airport",
+      "start": 69.66,
+      "end": 70.02
+    },
+    {
+      "word": "And",
+      "start": 70.56,
+      "end": 70.64
+    },
+    {
+      "word": "one",
+      "start": 70.78,
+      "end": 70.88
+    },
+    {
+      "word": "November",
+      "start": 70.94,
+      "end": 71.3
+    },
+    {
+      "word": "day",
+      "start": 71.38,
+      "end": 71.54
+    },
+    {
+      "word": "in",
+      "start": 71.62,
+      "end": 71.66
+    },
+    {
+      "word": "2022",
+      "start": 71.74,
+      "end": 72.48
+    },
+    {
+      "word": "that's",
+      "start": 72.8,
+      "end": 73.04
+    },
+    {
+      "word": "where",
+      "start": 73.06,
+      "end": 73.2
+    },
+    {
+      "word": "you",
+      "start": 73.24,
+      "end": 73.32
+    },
+    {
+      "word": "die",
+      "start": 73.4,
+      "end": 73.66
+    },
+    {
+      "word": "surrounded",
+      "start": 73.9,
+      "end": 74.28
+    },
+    {
+      "word": "by",
+      "start": 74.34,
+      "end": 74.42
+    },
+    {
+      "word": "strangers",
+      "start": 74.52,
+      "end": 74.98
+    },
+    {
+      "word": "with",
+      "start": 75.02,
+      "end": 75.14
+    },
+    {
+      "word": "boarding",
+      "start": 75.22,
+      "end": 75.5
+    },
+    {
+      "word": "passes",
+      "start": 75.56,
+      "end": 75.92
+    },
+    {
+      "word": "rushing",
+      "start": 76.14,
+      "end": 76.44
+    },
+    {
+      "word": "past",
+      "start": 76.5,
+      "end": 76.74
+    },
+    {
+      "word": "you",
+      "start": 76.8,
+      "end": 76.88
+    },
+    {
+      "word": "on",
+      "start": 76.98,
+      "end": 77.04
+    },
+    {
+      "word": "their",
+      "start": 77.06,
+      "end": 77.2
+    },
+    {
+      "word": "way",
+      "start": 77.24,
+      "end": 77.36
+    },
+    {
+      "word": "somewhere",
+      "start": 77.44,
+      "end": 77.78
+    },
+    {
+      "word": "else",
+      "start": 77.86,
+      "end": 78.0
+    }
+  ]
+}

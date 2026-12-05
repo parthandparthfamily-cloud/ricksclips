@@ -7,3 +7,6 @@ out/
 *.mp3
 *.mp4
 __pycache__/
+# per-project scratch output (frames, proxies, stills, mixes) and the three.js copy that tools/new_project.py makes from engine/web/lib
+projects/*/work/
+projects/*/web/lib/

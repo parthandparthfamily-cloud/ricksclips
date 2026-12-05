@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Lilita One';src:url(fonts/LilitaOne.ttf)}html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c"></canvas>
+<script>window.addEventListener('error',e=>{window.err=String(e.message);console.log('ERR '+e.message)});</script>
+<script type="module">
+import * as T from './toon.js';
+await document.fonts.load('40px "Lilita One"');
+const src = await (await fetch('cast_src.js')).text();
+const block = src.slice(src.indexOf('export const CAST') + 'export const CAST = '.length).trim().replace(/;\s*$/, '');
+const CAST = new Function('HERO', 'return ' + block)(T.HERO);
+const keys = Object.keys(CAST), cols = 6, cw = 420, ch = 820, rows = Math.ceil(keys.length / cols);
+const c = document.getElementById('c'); c.width = cols * cw; c.height = rows * ch + 140; const g = c.getContext('2d');
+g.fillStyle = '#9fd0ee'; g.fillRect(0, 0, c.width, c.height);
+g.fillStyle = '#20304a'; g.font = '84px "Lilita One"'; g.textAlign = 'center'; g.fillText('STUCK AT THE AIRPORT — NEW CAST', c.width / 2, 100);
+keys.forEach((k, i) => { const x = (i % cols) * cw + cw / 2, y = 140 + Math.floor(i / cols) * ch + ch - 70;
+  g.save(); g.translate(x, y); g.scale(0.92, 0.92); T.castDraw(g, CAST[k].o, CAST[k].opts); g.restore();
+  g.fillStyle = '#20304a'; g.font = '40px "Lilita One"'; g.textAlign = 'center'; g.fillText(CAST[k].label, x, y + 60); });
+window.ready = true;
+</script></body></html>
