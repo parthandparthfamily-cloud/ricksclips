@@ -1,0 +1,7 @@
+work/full/
+work/*.log
+Rendered/
+Raw/sfx/
+Raw/music/
+Claude/*.wav
+node_modules

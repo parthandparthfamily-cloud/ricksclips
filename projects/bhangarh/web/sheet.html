@@ -1,0 +1,24 @@
+<!doctype html><html><body style="margin:0;background:#e9c25e"><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const c = document.getElementById('c'), g = c.getContext('2d');
+g.fillStyle = '#e9c25e'; g.fillRect(0, 0, c.width, c.height);
+const P = T.PEOPLE, keys = Object.keys(P);
+const extra = ['hermitSit', 'monkey', 'monkeyEat', 'cow', 'sun'];
+const all = [...keys, ...extra]; const per = 12, cw = 200, rh = 500;
+all.forEach((k, i) => {
+  const x = 100 + (i % per) * cw, y = 420 + Math.floor(i / per) * rh;
+  g.save(); g.translate(x, y); g.scale(0.5, 0.5);
+  const exprs = ['grin', 'smile', 'smirk', 'shock', 'laugh', 'stern', 'nervous', 'beam', 'think', 'wink'];
+  const e = exprs[i % exprs.length];
+  if (k === 'hermitSit') { g.translate(0, -120); T.lotusSit(g, P.hermit, { expr: 'sleepy', L: 'hang', R: 'hang' }); }
+  else if (k === 'monkey') T.monkeyDraw(g, {}, { expr: 'smirk', arm: 'scratch' });
+  else if (k === 'monkeyEat') T.monkeyDraw(g, { fur: '#a8a29a', mask: '#3a3532' }, { expr: 'grin', arm: 'eat' });
+  else if (k === 'cow') { g.scale(0.6, 0.6); T.cowDraw(g, {}, { walk: 0.2 }); }
+  else if (k === 'sun') { g.scale(0.6, 0.6); T.sunDraw(g, {}, { expr: 'smirk' }); }
+  else { const pr = { guard: { R: 'mouth', propR: 'whistle', L: 'wave' }, officer: { R: 'holdUp', propR: 'stamp' }, maid: { R: 'holdUp', propR: 'oil' }, magician: { R: 'staff', propR: 'staff' }, vlogger: { R: 'holdUp', propR: 'selfie' }, guide: { R: 'staff', propR: 'lathi', L: 'point' }, builder1: { R: 'holdUp', propR: 'hammer' }, soldier: { R: 'staff', propR: 'spear' }, suitor1: { R: 'hold', propR: 'scrollOpen' }, seller: { R: 'holdUp', propR: 'oil' }, you: { L: 'wave', R: 'holdUp', propR: 'phone' }, villagerB: { R: 'holdUp', propR: 'bundle' } }[k] || {};
+    T.rick(g, P[k], { expr: e, ...pr }); }
+  g.restore(); g.font = '28px sans-serif'; g.fillStyle = '#2e211d'; g.textAlign = 'center'; g.fillText(k, x, y + 40);
+});
+window.done = true;
+</script></body></html>

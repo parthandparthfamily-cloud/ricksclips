@@ -25,6 +25,11 @@ Every mistake that has already happened once, so it never happens twice.
 - Never frame body parts alone (a tilt-up starting on boots). A reveal starts on a named story object, and a face/context is always in frame.
 - Sign text can overflow its board: auto-fit sign text.
 - A camera that is fitted to "include everyone" can fly backwards through a wall. Clamp every camera key inside the set's walls and ceiling.
+- Far backdrop hills can swallow a road: a camera outside the cone sees a flat green wall. Keep the backdrop ring clear of every road and camera path.
+- On a slope, put every prop and character at the ground height of its own spot (H(x,z)), never one height for the whole set (floating signs, sunk pots).
+- Balcony/railing shots: keep the camera above the rail, or the character hides behind the bars.
+- A camera flash done as a linear-space white mix greys out the whole frame; brighten (multiply) instead.
+- FX rings scaled up with a fixed tube ratio become fat slabs; big rings need a thin-ring geometry. Ambient motes drawn as toon solids read as black dots: make them tiny glowing orbs.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).
