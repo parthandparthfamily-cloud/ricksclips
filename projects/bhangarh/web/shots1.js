@@ -87,7 +87,7 @@ export const SHOTS1 = [
         monkeyCard(T, f, 4.9, H(4.9, -80) + 0.9, -80, { look: -0.5, arm: 'eat', expr: 'grin' })]; } },
   // 11 "with temples" — low orbit at the temple, flag flying
   { id: 'temples', a: 396, light: 'day',
-    cam: ck(396, [[0, [-12.5, 1.4, -20.5], [-20, 6.0, -40], 46, 4], [26, [-25.5, 2.2, -21.0], [-20, 6.6, -40], 44, -3, 'easeOut']]),
+    cam: ck(396, [[0, [-12.5, 1.4, -22.8], [-20, 6.0, -40], 46, 4], [26, [-25.5, 2.2, -23.4], [-20, 6.6, -40], 44, -3, 'easeOut']]),
     act: (f, T, c) => [monkeyCard(T, f, -18.6, 0.75, -30.6, { look: 0.4, arm: 'scratch', expr: 'neutral' })],
     fx: (f, o) => drift(o, f, { at: [-19, 2, -30], n: 10, r: 5, c: ['#f2a33a', '#e8c24e', '#d23b3b'], s: 0.12 }) },
   // 12 "markets" — fast dolly down the market street
