@@ -30,6 +30,9 @@ Every mistake that has already happened once, so it never happens twice.
 - Balcony/railing shots: keep the camera above the rail, or the character hides behind the bars.
 - A camera flash done as a linear-space white mix greys out the whole frame; brighten (multiply) instead.
 - FX rings scaled up with a fixed tube ratio become fat slabs; big rings need a thin-ring geometry. Ambient motes drawn as toon solids read as black dots: make them tiny glowing orbs.
+- The low-res proxy can hide a camera that clips a wall for a few frames. After the full-res render, scan every frame's mean
+  luminance, look at every dark run, and re-render only those frames once the camera is fixed. Dark whip frames that pan past a nearby
+  pillar are fine. A static or slow camera inside geometry is not.
 
 ## Audio
 - Trimming at whisper timestamps (-45 dB) cuts words mid-syllable. Trim on silence only (-58 dB, 90 ms guards).
