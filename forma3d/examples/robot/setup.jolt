@@ -1,0 +1,5 @@
+studio_cyclorama(size=20, color=(0.82,0.84,0.88), rough=0.85)
+env("studio_soft")
+sun_light("sun", az=40, el=50, power=3.0)
+camera(fov=34, pos=(2.0,-2.7,1.4), target=(0.1,0,0.75))
+render(engine="fast", res=(720,720), tone="agx")
