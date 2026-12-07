@@ -30,7 +30,8 @@ Cycles picks the GPU automatically (OptiX, CUDA, HIP, oneAPI or Metal) and falls
 - `scripts/scene_lib.py`: studio set (curved backdrop, AgX colour, three area lights, camera), plus Cycles GPU detection.
 - `scripts/face_grid.py`: renders a grid of face-control tests. This is how the control directions below were found.
 - `scripts/rig_report.py`: lists any rig's objects, embedded scripts, animator controls, sliders and driver safety.
-- `previews/`: `face_grid.png` (control tests), `keys_grid.png` (key poses), `contact.png` (frames from the rendered preview).
+- `previews/`: `face_grid.png` (control tests), `keys_grid.png` (key poses), `contact.png` (frames from the rendered preview);
+  `rain_lotto_preview.mp4` (640×360 at 16 samples, CPU), `lotto_contact.png`, `lotto_frame_130.png`.
 
 ## Short 2: Rain buys a lottery ticket (15 s, 360 frames)
 - **Windows:** double-click `RENDER_LOTTO.bat`. It works like the wave .bat, renders into `frames_lotto/` (resumable)
