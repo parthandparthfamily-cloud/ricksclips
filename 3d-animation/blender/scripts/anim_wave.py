@@ -53,7 +53,8 @@ def pose(look=0.0, head_turn=0.0, head_tilt=0.0, smile=0.0, brows=0.0, jaw=0.0, 
         raise_, swing = wave
         down = sh[s] + Vector((-0.07, -0.02, -(arm_len[s] - 0.03)))
         up = sh[s] + Vector((-0.17 - 0.035 * swing, -0.10, 0.16))
-        tgt = down.lerp(up, raise_)
+        # arc the hand up in front of the body (elbow bends first) instead of swinging the straight arm sideways
+        tgt = down.lerp(up, raise_) + Vector((0.10, -0.16, 0.04)) * (4 * raise_ * (1 - raise_))
         P.move(rig, "IK-Hand_Parent" + s, tgt - hand[s])
         P.rotate(rig, "IK-Hand_Parent" + s, (0, 1, 0), -82 + 172 * raise_)   # fingers from down to up
         P.rotate(rig, "IK-Hand_Parent" + s, (0, 0, 1), 90 * raise_)          # palm to camera
@@ -82,6 +83,8 @@ KEYS = {  # frame: pose kwargs (Bezier interpolation between keys gives the easi
     44:  dict(breathe=0.5, sway=0.3, look=0.5, head_turn=24, brows=0.9, smile=0.7, head_tilt=-5),
     50:  dict(breathe=0.4, sway=0.2, look=0.5, head_turn=24, brows=0.8, smile=1.0, head_tilt=-6, dip=1.0,
               wave=(0.15, 0)),                                              # anticipation
+    54:  dict(breathe=0.5, sway=0.15, look=0.5, head_turn=23, brows=0.9, smile=1.05, head_tilt=-5, dip=0.4,
+              wave=(0.55, 0)),                                              # hand comes up in front
     58:  dict(breathe=0.6, sway=0.1, look=0.5, head_turn=22, brows=1.0, smile=1.1, head_tilt=-4,
               wave=(1.0, -0.6), jaw=0.6),                                   # "hi!"
     64:  dict(breathe=0.6, look=0.5, head_turn=21, brows=1.0, smile=1.1, head_tilt=-6, wave=(1.0, 1.0), jaw=0.3),
@@ -89,6 +92,8 @@ KEYS = {  # frame: pose kwargs (Bezier interpolation between keys gives the easi
     76:  dict(breathe=0.5, look=0.5, head_turn=21, brows=0.9, smile=1.1, head_tilt=-6, wave=(1.0, 1.0)),
     82:  dict(breathe=0.5, look=0.5, head_turn=21, brows=0.8, smile=1.1, head_tilt=-4, wave=(1.0, -1.0)),
     88:  dict(breathe=0.4, look=0.5, head_turn=21, brows=0.8, smile=1.1, head_tilt=-6, wave=(1.0, 0.6)),
+    94:  dict(breathe=0.4, sway=-0.1, look=0.45, head_turn=20, brows=0.6, smile=1.05, head_tilt=-5,
+              wave=(0.45, 0)),                                              # arm comes back down in front
     100: dict(breathe=0.3, sway=-0.2, look=0.4, head_turn=18, brows=0.5, smile=1.0, head_tilt=-5),
     106: dict(breathe=0.4, sway=-0.25, look=0.4, head_turn=18, brows=0.5, smile=1.0, head_tilt=-5, blink=1.0),
     110: dict(breathe=0.5, sway=-0.3, look=0.4, head_turn=18, brows=0.5, smile=1.0, head_tilt=-5),
