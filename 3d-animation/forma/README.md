@@ -1,6 +1,6 @@
-# forma3d — headless 3D animation test bench
+# 3d-animation/forma: headless 3D animation test bench
 
-A separate experiment from the Ricks-style video kit: the rules about `characters/rick.js` and the Ricks look do
+Part of `3d-animation/` (see its README). A separate experiment from the Ricks-style video kit: the rules about `characters/rick.js` and the Ricks look do
 **not** apply here. It builds 3D characters, animates them and renders MP4s from the command line, with no Blender and no GPU.
 
 | Tool | Job | Repo |
