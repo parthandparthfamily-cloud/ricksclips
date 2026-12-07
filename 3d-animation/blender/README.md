@@ -32,6 +32,31 @@ Cycles picks the GPU automatically (OptiX, CUDA, HIP, oneAPI or Metal) and falls
 - `scripts/rig_report.py`: lists any rig's objects, embedded scripts, animator controls, sliders and driver safety.
 - `previews/`: `face_grid.png` (control tests), `keys_grid.png` (key poses), `contact.png` (frames from the rendered preview).
 
+## Short 2: Rain buys a lottery ticket (15 s, 360 frames)
+- **Windows:** double-click `RENDER_LOTTO.bat`. It works like the wave .bat, renders into `frames_lotto/` (resumable)
+  and writes `Rendered\rain_lotto.mp4`. At 1920×1080 with 128 samples, expect roughly 1–2 hours on a modern GPU.
+- **Linux/macOS:** `blender -b --disable-autoexec assets/rain.blend --python scripts/lotto.py -- "$PWD/frames_lotto" anim 1920x1080 128 1-360`.
+  Use `stills 640x360 16 100,170,262` to check single frames, or `save` to write `lotto_scene.blend` to open and tweak in Blender.
+- **Story:** she walks down the street → spots the $1,000,000 jackpot → takes a coin from her pocket and drops it in →
+  presses the glowing button (the screen flashes) → the ticket prints and she grabs it → looks at it, hugs it with her eyes
+  shut and makes a wish → anticipation dip, happy hop, ticket held high.
+- **Five shots** cut with timeline markers: a wide tracking walk, an over-the-shoulder shot of the screen, the machine's
+  point of view (a camera inside the kiosk whose near clip cuts through the screen), a side shot of the coin and button,
+  a close-up of the ticket and a pull-back for the hop.
+- `scripts/lotto_set.py` builds the set from code: brick shopfront with lit windows, striped awning, planters, street lamp,
+  pavement and road, and the LOTTO kiosk (screen texts, slots, button, sign). Everything is procedural; no downloads.
+- `scripts/lotto.py` does the acting:
+  - `pose()` places Rain anywhere in the world (`pos`, `yaw`) and takes the same acting dials as the wave, plus feet, hand
+    targets with wrist rotations, finger grip, nod, lean, twist, eye target and ponytail swing.
+  - `walk()` is a small procedural walk planner (foot plants, swing arcs, heel pitch, pelvis bob/sway, hip yaw, arm swing).
+  - Props (coin, ticket) follow her hand by baking `hand_matrix @ offset` per frame; the offset is measured at the grab
+    frame so nothing pops.
+- **Lessons:**
+  - `TGT-Eyes` is parented to the pelvis through an Armature constraint (`Properties_Face["eye_target_parents"]`,
+    1 = pelvis). Once she turns, world-space eye targets roll her eyes away to blank whites. Set it to 0 (root) when posing in world space.
+  - The ponytail (`FK-Hair_Ponytail2..4`) rests sticking straight back. Rotate it −50° on local X to let it hang.
+  - Check stills from the middle of every shot. Most fixes were camera framing, and a 480×270, 12-sample still set takes about 7 minutes on CPU.
+
 ## Rain's controls (measured with face_grid.py)
 | Want | Control | Move |
 |---|---|---|
@@ -39,7 +64,8 @@ Cycles picks the GPU automatically (OptiX, CUDA, HIP, oneAPI or Metal) and falls
 | open jaw | `MSTR-Jaw` | rotate about world X, +12 to +14° |
 | brows up / angry | `MSTR-Eyebrow.L/.R` | world +Z / −Z, about 0.011 m |
 | blink / wide eyes | `ACT-Eyelid_Upper.L/.R` | local X rotation: +62° closed, −30° wide |
-| eye direction | `TGT-Eyes` | move the target (it sits 0.77 m in front of her face) |
+| eye direction | `TGT-Eyes` | move the target (it sits 0.77 m in front of her face); set `eye_target_parents` = 0 first if she moves or turns |
+| ponytail | `FK-Hair_Ponytail2..4` | local X: −50° hangs it down; local Z swings it side to side |
 | head / neck | `FK-Head`, `FK-Neck` | world rotations (Z = turn, Y = tilt) |
 | hands (IK) | `IK-Hand_Parent.L/.R` | world move plus rotate; `IK-Pole-Forearm.*` aims the elbow |
 | body | `MSTR-Pelvis_Parent`, `MSTR-Chest_Parent` | weight shift, breathing, anticipation dip; the feet stay planted by IK |
