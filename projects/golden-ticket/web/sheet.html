@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0;background:#cfe6ea"><canvas id="c" width="2700" height="2500"></canvas><script type="module">
+import { rick } from './toon.js'; import { C } from './cast.js';
+for (const [n, f] of [['lilita','LilitaOne.ttf']]) { const ff = new FontFace(n, `url(fonts/${f})`); await ff.load(); document.fonts.add(ff); }
+const g = document.getElementById('c').getContext('2d'); g.fillStyle='#bfe0e2'; g.fillRect(0,0,2700,2500);
+const ex=['grin','smirk','shock','smile','laugh','nervous','stern','angry','beam','sly','think','wink'], PR={you:'cashfan',agent:'champ',sales:'goldticket',ceo:'pen',acct:'mag',son:'foam',buddy:'tropic',suitman:'letter',photog:'camera',judge:'trophyplane',mia:'laptop',guard:'teacup',chef:'fork'};
+Object.entries(C).forEach(([k,o],i)=>{const x=130+(i%12)*222,y=600+Math.floor(i/12)*620;g.save();g.translate(x,y);g.scale(.62,.62);rick(g,o,{expr:ex[i%12],R:PR[k]?'holdUp':'hang',propR:PR[k],L:'hip'});g.restore();g.fillStyle='#222';g.font='26px lilita';g.textAlign='center';g.fillText(k,x,y+36);});
+window.ready=1;</script></body></html>
